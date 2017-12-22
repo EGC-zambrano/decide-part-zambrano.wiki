@@ -1,7 +1,5 @@
 # Entregables
 
-En este respositorio se van a poner ejemplos de cómo organizar y presentar los entregables del proyecto de EGC. 
-
 Debe leer el [enunciado](https://1984.lsi.us.es/wiki-egc/index.php/Archivo:TrabajoEGC_17_18.pdf) para entender a qué se refiern cada uno de los entregables. 
 
 ## Documento del proyecto
