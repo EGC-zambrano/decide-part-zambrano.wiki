@@ -1,6 +1,6 @@
 # Entregables
 
-Debe leer el [enunciado](https://1984.lsi.us.es/wiki-egc/index.php/Archivo:TrabajoEGC_17_18.pdf) para entender a qué se refiern cada uno de los entregables. 
+Debe leer el [enunciado](https://1984.lsi.us.es/wiki-egc/index.php/Archivo:TrabajoEGC_17_18.pdf) para entender a qué se refieren cada uno de los entregables. 
 
 ## Documento del proyecto
 
