@@ -1,7 +1,3 @@
-# Entregables
-
-Debe leer el [enunciado](https://1984.lsi.us.es/wiki-egc/index.php/Archivo:TrabajoEGC_17_18.pdf) para entender a qué se refieren cada uno de los entregables. 
-
 ## Documento del proyecto
 
 El documento del proyecto debe ser un documento que sintetice los aspectos del proyecto elegido para su desarrollo con respecto a los temas vistos en clases.
