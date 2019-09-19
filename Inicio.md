@@ -1,0 +1,1 @@
+En esta wiki podrá encontrar información de cómo elaborar los entregables de EGC. No olvide haber leído el enunciado del proyecto previamente en el apartado correspondiente del [wiki de la asignatura](https://1984.lsi.us.es/wiki-egc/index.php/Proyecto_-_19/20). 
