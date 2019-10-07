@@ -1,1 +1,1 @@
-* Diario del grupo
+* [Diario del equipo](https://github.com/EGCETSII/Entregables/wiki/Diario-del-Equipo)
