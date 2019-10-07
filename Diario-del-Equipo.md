@@ -23,7 +23,7 @@ Esta es una plantilla propuesta para llevar el diario del equipo. Esta plantilla
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2019-01
-(usar el formato año-identificador para poner número al acta. En dicho identificador se recomienda usar un número incremental)
+(_usar el formato año-identificador para poner número al acta. En dicho identificador se recomienda usar un número incremental. La primera reunión deberá tener los acuerdos tomados para el "acta fundacional" según lo que se refleja en el enunciado del proyecto_)
 * Asistentes: A, B, C
 * Acuerdos tomados:
 ** Acuerdo 2019-01-01: redacción del acuerdo
