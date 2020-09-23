@@ -4,9 +4,9 @@ Esta es una plantilla propuesta para llevar el diario del equipo. Esta plantilla
 (usar el nombra del proyecto siguiendo el patrón indicado)
 * grupo X (1 o 2 según sea mañana o tarde)
 * [ID de opera](http://opera.eii.us.es/egc/public/trabajo/ver/id/XXXX): el número asignado al proyecto (el de la URL)
-* Curso escolar: 2019/2020
+* Curso escolar: 2020/2021
 * Asignatura: Evolución y gestión de la configuración
-* Milestone en el que se entrega la documentación: M3
+* Milestone en el que se entrega la documentación: M3/M4
 ## Miembros del grupo (en orden alfabético según apellido): 
 * [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
 * [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
