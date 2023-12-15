@@ -1,6 +1,6 @@
 - [Modelo de portada para decide-part-zambrano-1](Part-Zambrano-1-Modelo-de-portada)
 - [Diario del equipo para decide-part-zambrano-1](Part-Zambrano-1-Diario-del-Equipo)
-- [Documento del proyecto para decide-part-zambrano-1](Part-Zambrano-1-Documento-del-proyecto para)
+- [Documento del proyecto para decide-part-zambrano-1](Part-Zambrano-1-Documento-del-proyecto)
 - [Modelo de portada para decide-part-zambrano-2](Part-Zambrano-2-Modelo-de-portada)
 - [Diario del equipo para decide-part-zambrano-2](Part-Zambrano-2-Diario-del-Equipo)
 - [Documento del proyecto para decide-part-zambrano-2](Part-Zambrano-2-Documento-del-proyecto)
