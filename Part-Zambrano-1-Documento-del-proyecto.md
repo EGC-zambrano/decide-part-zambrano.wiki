@@ -62,7 +62,7 @@ Luego, mostraremos un ejemplo de un ejercicio de una propuesta de cambio, donde 
 
 Finalmente, en el apartado de conclusiones y trabajo futuro, de destacarán las conclusiones obtenidas y las lecciones aprendidas a lo largo del proyecto. Esto ayudará a presentar una sección sobre mejoras propuestas para el futuro, que podrían ser implementadas a la hora de afrontar un nuevo proyecto o curso.
 
-Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
+
 
 ### Descripción del sistema (1.500 palabras aproximadamente)
 Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
