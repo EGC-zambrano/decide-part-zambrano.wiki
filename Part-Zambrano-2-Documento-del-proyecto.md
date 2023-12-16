@@ -1,21 +1,3 @@
-El documento del proyecto debe ser un documento que sintetice los aspectos del proyecto elegido para su desarrollo con respecto a los temas vistos en clases. 
-
-Debe tener claramente identificados los nombres y apellidos de cada componente, grupo al que pertenecen (1, 2, o 3 mañana o tarde), curso académico, nombre del proyecto (seguir la política de nombres). Use este [[modelo de portada]] para el documento del proyecto y alójelo en su repositorio o en una página del [wiki](https://1984.lsi.us.es/wiki-egc/) de la asignatura.  
-
-Debe ser un documento elaborado en formato [wiki]. 
-
-Debe ser un documento presentado de manera profesional guardando la forma en los estilos y contenidos y con el máximo nivel de rigor académico y profesional.
-
-Este curso se recomienda que el documento se aloje o bien en el [wiki de la asignatura](https://1984.lsi.us.es/wiki-egc/) o bien en el repositorio del proyecto usando para ello el lenguaje de [markdown](https://guides.github.com/features/mastering-markdown/) que ofrece github. 
-
-Tenga en cuenta los siguientes comentarios generales: 
-
-* Siempre diferencie claramente las secciones y subsecciones y para ello use etiquetas de encabezado como las que se disponen en los lenguajes tipo _markdown_
-
-# Apartados del documento 
-
-El documento del proyecto tendrá (al menos) que sintetizar los siguientes apartados:
-
 ### Indicadores del proyecto
 
 (_debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces_)
@@ -37,12 +19,26 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 
 ### Integración con otros equipos
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
+* [Part Zambrano 1](https://github.com/EGC-zambrano): Part Zambrano 1 es un equipo formado por 6 personas, en su mayoría pertenecientes al grupo 3 de teoría. Se decidió integrarse con ellos ya que compartíamos la opinión de que tratar de colaborar para aspirar a una mayor nota era beneficioso. Se llegó al concenso de que nos dividiríamos ciertas partes del sistema pero siempre manteniendo cierta correlación para incentivar la colaboración y la comunicación.
 
-## Resumen ejecutivo (800 palabras aproximadamente)
-Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
+## Resumen ejecutivo
+Este resumen ejecutivo servirá para describir de una forma breve y resumida los distintos aspectos que han formado parte de nuestro proyecto para la asignatura de Evolución y Gestión de la Configuración impartida en el cuarto año de Ingeniería Informática de Software, tales como la coordinación entre equipos, el foco funcional de nuestro grupo, y la gestión de código e incidencias. El nombre de nuestro proyecto es Decide Zambrano. El proyecto está realizado en forma de colaboración entre dos grupos distintos, que los llamamos como dos partes: Part Zambrano 1 y Part Zambrano 2. Este documento pertenece a Part Zambrano 2. Part Zambrano 2 está formado por los cinco miembros que aparecen en la portada del mismo, siendo así sus integrantes: Marco Chasco Barry, Javier García Aguilar, José Miguel García Casillas, Marta Inés González Diánez, y Antonio Rodríguez Ruiz. Todos los integrantes pertenecen al grupo 1 de teoría a excepción de José Miguel, que pertenece al grupo 3.
+
+Siendo nuestro proyecto uno en el que trabajan más de un equipo conjuntamente, es necesario definir una serie de políticas de trabajo y coordinación, tanto entre grupos como internamente. Para ello se llegó al concenso de que sería necesario, por una parte, que cada grupo tuviera 2 representates, uno principal y otro que serviría para sustituir al representante principal en caso de que este no esté disponible en un momento determinado. Estos representantes, junto a un secretario designado, se reuniran puntualmente para tomar aquellas decisiones que impacten a todos los integrantes del proyecto y que puedan ser claves en el avance del mismo. Un ejemplo de estas reuniones serían las reuniones de kickoff para decedir en que se trabajará o las reuniones posteriores a los milestones para discutir mejoras en las metodologías utilizadas. Todas estas reuniones se encuentran registradas en el diario del equipo de Part Zambrano 2.
+
+Además de esto, internamente nuestro equipo de trabajo realiza reuniones informales a lo largo de la semana para discutir el estado de las tareas y plantear posibles soluciones a problemas encontrados por el equipo ya sean estos relacionados a ciertas tareas o a las metodologías utilizadas. También se incita la colaboración y el esfuerzo conjunto al compartir distintas responsabilidades dentro de una misma tarea como se discutirá mas adelante.
+
+El proyecto sobre el que nos basamos para realizar mejoras funcionales en colaboración con Part Zambrano 1 es la plataforma Decide, una plataforma libre y de código de abierto centrada en ofrecer servicios de voto electrónico. El foco principal de Part Zambrano 2 en este proyecto es el de extender y mejorar la experiencia de un usuario (votante) para que sea mas atractiva y funcional que la ya provista por la plataforma existente. Esto es posible lograrlo gracias a una colaboración estrecha con Part Zambrano 1, que trabaja realizando cambios en la lógica de la plataforma brindando así nuevas capacidades al sistema.
+
+Para lograr realizar un trabajo eficiente, dinámico y gestionar la gran cantidad de procesos pararelos en el desarrollo de nuestra versión de Decide ha sido necesario definir una serie de reglas y procesos para la gestión de código e incidencias. Estas reglas incluyen pero no se limitan a: El uso de un único repositorio de código para ambos Part Zambrano, una metodología de gestión de incidencias con plantillas y tags definidas, la incorporación de un servidor de integración continua y automatización de tareas, o la definición de reglas de ramas para prevenir accidentes inesperados.
+
+De manera más detallada se explicará en en apartado de **Descripcion del sistema** qué cambios se han realizado, con qué motivación, que dificultades técnicas se han encontrado, como se han soluciado, cómo se han integrado con el resto del sistema y cómo estos se relacionan con el sistema previo al comienzo de este proyecto así como con los cambios realizados por Part Zambrano 1.
+
+En el apartado de **Visión global del proceso de desarrollo** se detallará que metodología y que herramientas se han utilizado para la integración de características, ya sean estas humanas o automatizadas mediante un servidor de CI. Así pues se hablará tabmién de las políticas de código y gestión de incidencias, danto por tanto una visión general del proceso completo necesario para integrar una nueva característica en el sistema y terminar desplegando esta en un servidor de producción.
+
+Posteriormente se detallará los distintos entornos de trabajo y de pruebas locales de los que han hecho uso el equipo, en la sección de **Entorno de desarrollo**, donde se darán instrucciones para su instalación y puesta en marcha del proyecto Decide realizado por Part Zambrano.
+
+Finalmente se detallará como implementar un nuevo cambio desde 0 siguiendo las políticas definidas anteriormente y se discutirán posibles mejoras y trabajo futuro.
 
 ### Descripción del sistema (1.500 palabras aproximadamente)
 Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
