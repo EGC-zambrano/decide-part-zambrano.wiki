@@ -66,16 +66,16 @@ Finalmente, en el apartado de conclusiones y trabajo futuro, de destacarán las 
 
 
 ### Descripción del sistema (1.500 palabras aproximadamente)
-Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto.
+_Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto._
 
-Este proyecto es un fork de la plataforma de voto electrónico Decide que está desarrollada en Django, un framework de desarrollo web con licencia de software libre permisiva MPL (no copy-left) escrito en Python.
+Este proyecto es un fork de la plataforma de voto electrónico Decide que está desarrollada en Django, un framework de desarrollo web con licencia de software libre permisiva MPL (no copy-left) escrito en Python. La plataforma, en cambio, tiene licencia copyleft AGPL-3.0.
 
 El **funcionamiento básico** de la aplicación es el siguiente:
-* Un administrador inicia sesión en su cuenta y crea una votación. Esta votación incluye un título, una descripción y una o más preguntas con varias opciones para votar. También tiene que designar un censo para determinar qué usuarios tendrán permiso para votar y cuáles no, y unas autoridades que recuenten los votos posteriormente.
-* El admin abre la votación para que el resto de usuarios puedan votar en una interfaz (cabina de votación) designada para ello, tras iniciar sesión y que el sistema compruebe que tienen permiso para hacerlo.
-* Una vez el admin lo desee, se cierra la votación e inicia el recuento de votos. Una vez el recuento sea exitoso, podrán visualizarse los resultados de la votación, tanto de forma numérica como en gráficas.
+* Un administrador (admin) inicia sesión en su cuenta y crea una votación. Esta votación incluye un título, una descripción y una o más preguntas con varias opciones para votar. También tiene que designar un censo para determinar qué usuarios tendrán permiso para votar y cuáles no, y unas autoridades que recuenten los votos posteriormente.
+* El admin abre la votación para que el resto de usuarios puedan votar en una interfaz (cabina de votación) designada para ello, tras iniciar sesión en ella y que el sistema compruebe que tienen permiso para hacerlo.
+* Una vez el admin lo desee, se cierra la votación e inicia el recuento de votos (ambos procesos son distintos). Una vez el recuento sea exitoso, los usuarios podrán visualizar los resultados de la votación en una interfaz, tanto de forma numérica como en gráficas.
 
-La aplicación está formada por múltiples **subsistemas** que manejan funciones específicas. Son independientes entre sí, pero se interconectan implementando una API concreta.
+La aplicación está formada por múltiples **subsistemas** que manejan funciones específicas. Son independientes entre sí, pero se interconectan implementando una API concreta. Entre paréntesis se enumeran los nombres que tienen dichos subsistemas dentro de la aplicación.
 
 * **Autenticación (authentication).** Se encarga de la autenticación de los usuarios, comprobando que las credenciales que introduzcan sean correctas. Está interconectado con el subsistema de cabina de votación (para autenticar al usuario que inicie sesión en ella) y el subsistema de almacenamiento de votos (para comprobar su validez).
 
@@ -98,29 +98,29 @@ Ambos grupos hemos implementado múltiples **funcionalidades y mejoras** a la ap
 
 * **Registro de usuarios.** Una página de registrar usuario con el mismo diseño que la página de inicio. Dicha página también comprueba que la contraseña introducida cumpla con los criterios típicos para que una contraseña sea segura.
 
-* **Iniciar sesión con Google.** La página de login permite iniciar sesión con una cuenta de Google.
+* **Iniciar sesión con Google.** La página de login permite iniciar sesión con una cuenta de Google, facilitando el proceso a la mayoría de usuarios.
 
-* **Iniciar sesión con Github.** La página de login permite iniciar sesión con una cuenta de Github.
+* **Iniciar sesión con Github.** La página de login permite iniciar sesión con una cuenta de Github, facilitando el proceso.
 
 * **Cerrar sesión.** La página permite cerrar sesión desde el botón de usuario en la página de inicio.
 
-* **Cambiar contraseña.** Permite al usuario cambiar su contraseña por otra desde el botón de usuario en la página de inicio.
+* **Cambiar contraseña.** Permite al usuario cambiar su contraseña por otra desde el botón de usuario en la página de inicio, en caso de necesitarlo.
 
-* **reCAPTCHA.** Implementa reCAPTCHA en las páginas de registro y login, para impedir que los bots puedan registrarse y abusar del sistema.
+* **reCAPTCHA.** Implementa reCAPTCHA en las páginas de registro y login, para impedir que los bots puedan registrarse en la página y abusar del sistema.
 
-* **Email tras registrarse.** Después de que un usuario se registre, la aplicación le enviará un email para autenticarlo. Si un usuario no autenticado intenta votar, se le devolverá a la página de inicio y se le dirá que verifique su cuenta.
+* **Email tras registrarse.** Después de que un usuario se registre, la aplicación le enviará un email para verificarlo. Si un usuario no verificado intenta votar en una cabina, se le devolverá a la página de inicio y se le dirá que verifique su cuenta.
 
 * **Lista de votaciones.** Muestra a los usuarios una lista con las votaciones disponibles, accesible desde la página de inicio.
 
-* **Votación múltiple.** Permite crear una votación donde se puedan elegir múltiples respuestas, a diferencia del resto de votaciones donde solo se puede elegir una.
+* **Votación múltiple.** Permite crear una votación donde se puedan elegir múltiples respuestas, a diferencia del resto de votaciones donde solo se puede elegir una. Esto aumentará la variedad de votaciones que se puedan realizar con la aplicación.
 
-* **Votación en blanco.** Permite que una votación se pueda votar en blanco mediante un atributo que, si se activa al crear la pregunta, crea una opción de votar en blanco debajo de las demás.
+* **Votación en blanco.** Permite que una votación se pueda votar en blanco mediante un atributo que, si se activa al crear la pregunta, crea una opción de votar en blanco debajo de las demás. Esto permitirá a los usuarios que no estén de acuerdo con las opciones de la pregunta votar igualmente.
 
 * **Votación booleana.** Permite crear una votación que solo tenga opciones de sí y no, facilitando crear preguntas que se respondan de dicha forma. A diferencia de otros tipos de votaciones este crea las opciones automáticamente, sin permitir crear más. También es compatible con la votación en blanco, añadiendo una tercera opción al respecto si el atributo se activa.
 
-* **Reabrir votaciones.** Permite volver a abrir una votación después de cerrarla, dando la oportunidad a usuarios que no pudieron votar en el plazo a hacerlo.
+* **Reabrir votaciones.** Permite volver a abrir una votación después de cerrarla, dando la oportunidad a usuarios que no pudieron votar en el plazo a hacerlo. Al hacerlo, el atributo de fecha de finalización de la votación se reiniciará.
 
-* **Opiniones.** Los usuarios que pertenezcan al censo de una determinada votación pueden dejar comentarios anónimos en una sala de chat de dicha votación.
+* **Opiniones.** Los usuarios que pertenezcan al censo de una determinada votación pueden dejar comentarios anónimos en una sala de chat de dicha votación, permitiendo dejar feedback al respecto.
 
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
