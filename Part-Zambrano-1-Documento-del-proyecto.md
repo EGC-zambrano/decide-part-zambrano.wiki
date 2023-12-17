@@ -66,8 +66,6 @@ Finalmente, en el apartado de conclusiones y trabajo futuro, de destacarán las 
 
 
 ### Descripción del sistema (1.500 palabras aproximadamente)
-_Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto._
-
 Este proyecto es un fork de la plataforma de voto electrónico Decide que está desarrollada en Django, un framework de desarrollo web con licencia de software libre permisiva MPL (no copy-left) escrito en Python. La plataforma, en cambio, tiene licencia copyleft AGPL-3.0.
 
 El **funcionamiento básico** de la aplicación es el siguiente:
