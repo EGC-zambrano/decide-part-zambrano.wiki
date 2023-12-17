@@ -91,24 +91,11 @@ La aplicación está formada por múltiples **subsistemas** que manejan funcione
 
 * **Visualización de resultados (visualizer).** Muestra los resultados de las votaciones en una interfaz de forma gráfica y entendible, con gráficas y tablas. Interconectado con cabina de votación (para determinar de qué cabina sacarlos).
 
-Ambos grupos hemos implementado múltiples **funcionalidades y mejoras** a la aplicación, incluyendo:
-* **Página de inicio.** Dispone de botones para ver las votaciones disponibles, registrar un nuevo usuario e iniciar sesión.
+Nuestro grupo, Part Zambrano 1, ha implementado múltiples **funcionalidades y mejoras** a la aplicación, incluyendo:
 
 * **Registro de usuarios.** Una página de registrar usuario con el mismo diseño que la página de inicio. Dicha página también comprueba que la contraseña introducida cumpla con los criterios típicos para que una contraseña sea segura.
 
-* **Iniciar sesión con Google.** La página de login permite iniciar sesión con una cuenta de Google, facilitando el proceso a la mayoría de usuarios.
-
-* **Iniciar sesión con Github.** La página de login permite iniciar sesión con una cuenta de Github, facilitando el proceso.
-
-* **Cerrar sesión.** La página permite cerrar sesión desde el botón de usuario en la página de inicio.
-
-* **Cambiar contraseña.** Permite al usuario cambiar su contraseña por otra desde el botón de usuario en la página de inicio, en caso de necesitarlo.
-
-* **reCAPTCHA.** Implementa reCAPTCHA en las páginas de registro y login, para impedir que los bots puedan registrarse en la página y abusar del sistema.
-
 * **Email tras registrarse.** Después de que un usuario se registre, la aplicación le enviará un email para verificarlo. Si un usuario no verificado intenta votar en una cabina, se le devolverá a la página de inicio y se le dirá que verifique su cuenta.
-
-* **Lista de votaciones.** Muestra a los usuarios una lista con las votaciones disponibles, accesible desde la página de inicio.
 
 * **Votación múltiple.** Permite crear una votación donde se puedan elegir múltiples respuestas, a diferencia del resto de votaciones donde solo se puede elegir una. Esto aumentará la variedad de votaciones que se puedan realizar con la aplicación.
 
@@ -117,9 +104,6 @@ Ambos grupos hemos implementado múltiples **funcionalidades y mejoras** a la ap
 * **Votación booleana.** Permite crear una votación que solo tenga opciones de sí y no, facilitando crear preguntas que se respondan de dicha forma. A diferencia de otros tipos de votaciones este crea las opciones automáticamente, sin permitir crear más. También es compatible con la votación en blanco, añadiendo una tercera opción al respecto si el atributo se activa.
 
 * **Reabrir votaciones.** Permite volver a abrir una votación después de cerrarla, dando la oportunidad a usuarios que no pudieron votar en el plazo a hacerlo. Al hacerlo, el atributo de fecha de finalización de la votación se reiniciará.
-
-* **Opiniones.** Los usuarios que pertenezcan al censo de una determinada votación pueden dejar comentarios anónimos en una sala de chat de dicha votación, permitiendo dejar feedback al respecto.
-
 
 ## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 En el contexto actual, la integración de la tecnología en procesos democráticos es fundamental para garantizar la transparencia y participación efectiva de los ciudadanos. El proyecto de desarrollo de una página web para votaciones se ha convertido en una herramienta esencial para abordar este objetivo, concentrándose en aspectos cruciales como la autenticación del usuario, la ejecución de votaciones, la cabina de votaciones virtual, un visualizador de resultados en tiempo real y una funcionalidad clave: la gestión eficiente del censo electoral.
