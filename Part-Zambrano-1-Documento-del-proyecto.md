@@ -120,8 +120,81 @@ Ambos grupos hemos implementado múltiples **funcionalidades y mejoras** a la ap
 
 * **Opiniones.** Los usuarios que pertenezcan al censo de una determinada votación pueden dejar comentarios anónimos en una sala de chat de dicha votación, permitiendo dejar feedback al respecto.
 
+
 ## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
-Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
+En el contexto actual, la integración de la tecnología en procesos democráticos es fundamental para garantizar la transparencia y participación efectiva de los ciudadanos. El proyecto de desarrollo de una página web para votaciones se ha convertido en una herramienta esencial para abordar este objetivo, concentrándose en aspectos cruciales como la autenticación del usuario, la ejecución de votaciones, la cabina de votaciones virtual, un visualizador de resultados en tiempo real y una funcionalidad clave: la gestión eficiente del censo electoral.
+
+La autenticación de usuarios representa el pilar fundamental de este proyecto, priorizando la seguridad y la legitimidad de cada voto emitido. A través de robustos sistemas de verificación y protección de identidad, se ha buscado garantizar la integridad del proceso electoral digital, permitiendo únicamente la participación de usuarios autorizados y evitando la duplicidad de votos.
+
+El desarrollo de un sistema de votaciones intuitivo y accesible ha sido otro punto focal. Se ha trabajado en la creación de un entorno amigable que permita a los usuarios ejercer su derecho al voto de manera sencilla y segura desde cualquier dispositivo conectado a internet.
+Asimismo, conscientes de la importancia del censo electoral para la precisión y validez del proceso, se ha implementado una funcionalidad innovadora que simplifica la gestión del censo. Esta herramienta permite la carga de censos electorales a través de archivos CSV, agilizando considerablemente la creación y actualización del censo de votantes, facilitando así la administración eficiente de los registros.
+
+La implementación de una cabina de votaciones virtual se ha diseñado para ofrecer un espacio privado y protegido, reflejando la experiencia de una votación tradicional, pero en un entorno digital. Esta cabina asegura la confidencialidad y privacidad del sufragio, garantizando que las decisiones individuales sean respetadas sin influencias externas.
+
+Además, se ha desarrollado un visualizador de resultados en tiempo real, una herramienta fundamental para proporcionar transparencia durante y después del proceso electoral. Este componente ofrece una representación gráfica de los resultados, permitiendo a los usuarios interesados seguir el progreso de las votaciones de manera clara y precisa.
+
+Este documento tiene como objetivo proporcionar una visión integral del proceso de desarrollo de esta plataforma de votación digital, destacando los aspectos clave que han sido prioritarios en la creación de esta herramienta fundamental para la participación democrática.
+
+El proyecto "Decide" en Django se ha presentado como un desafío significativo dentro del ámbito educativo, donde múltiples funcionalidades del sistema se han dividido en subsistemas clave: autenticación, votaciones, cabina de votación, censo y visualización. Para abordar estas funcionalidades, dos grupos colaborativos han establecido una estrategia clara de desarrollo e integración.
+
+### Planificación Inicial y Acuerdos de Implementación
+
+En una reunión inicial entre los grupos, se definieron los subsistemas a implementar y se asignaron tareas específicas dentro de cada uno de ellos. Esto incluyó desde aspectos de autenticación, como el registro de usuarios, el inicio de sesión desde distintas plataformas y la recuperación de contraseña, hasta características avanzadas de votación como múltiple, por prioridad y booleana, así como la creación de la cabina de votación y la visualización de resultados.
+
+### Tecnologías Utilizadas
+
+El proyecto ha sido desarrollado utilizando tecnologías específicas tanto para el backend como para el frontend. En el backend, se ha empleado principalmente Python como lenguaje principal para el desarrollo. Django, como framework de alto nivel para Python, ha facilitado la implementación eficiente de las diversas funcionalidades del sistema, proporcionando un entorno robusto y seguro para la gestión de datos y la lógica de la aplicación.
+
+En cuanto al frontend, se ha trabajado con una combinación de HTML, CSS y JavaScript para crear la interfaz de usuario. Estas tecnologías han permitido la creación de páginas web interactivas, intuitivas y responsivas, proporcionando una experiencia de usuario fluida y amigable.
+
+La integración de estas tecnologías ha sido clave para el éxito del proyecto, ya que Python junto con Django ha gestionado la lógica del sistema, la manipulación de datos y la comunicación con la base de datos, mientras que HTML, CSS y JavaScript se han utilizado para la presentación de la interfaz de usuario, permitiendo una experiencia visualmente atractiva y funcional para los usuarios finales.
+
+Esta combinación de tecnologías backend y frontend ha contribuido en gran medida al desarrollo exitoso y efectivo del proyecto "Decide" en Django, permitiendo la implementación de funcionalidades complejas con una interfaz de usuario intuitiva y atractiva.
+
+### Metodología de Desarrollo y Colaboración
+
+Para garantizar la integración armoniosa entre los grupos, se han establecido procesos y herramientas específicos. El flujo de trabajo en GitHub se rige por la creación de ramas con nombre "feature/tarea" a partir de la rama "develop" (proveniente de la rama principal “main”), el uso de plantillas para issues y commits bajo el estándar "conventional commits". Además, se ha implementado una política de revisión cruzada mediante pull requests, involucrando a miembros de ambos grupos para asegurar la calidad del código y la detección de posibles errores. Estas pull requests deben asignarse a las personas que han trabajado en ella (tanto para implementar la tarea como para hacer los tests), debe describir detalladamente en qué consiste la implementación y los pasos a seguir para implementarla, se asignan los labels adecuados, la issue creada para la rama y la columna apropiada del kanban de la organización y se eligen dos “reviewers” para revisar la rama. Estos “reviewers” deben ser uno de tu grupo (y que no haya trabajado en la tarea) y otro del otro grupo, para comprobar que todos estamos de acuerdo con la implementación y si descubrimos algún bug que los desarrolladores no se han dado cuenta). 
+
+### Pruebas y Garantía de Calidad
+
+La realización de pruebas está asignada estratégicamente para fomentar una revisión exhaustiva del código. Cada tarea implementada debe ser testeada por un miembro del mismo grupo que no haya trabajado en el mismo subsistema. Los tipos de casos de prueba que hemos utilizado son:
+
+* **Pruebas Unitarias (UnitTest):** Estas pruebas han evaluado unidades específicas de código y funciones, asegurando la corrección y robustez en niveles granulares.
+* **Pruebas de Carga (Locust):** La simulación de cargas ha permitido evaluar la capacidad y respuesta del sistema bajo condiciones de estrés simuladas.
+* **Pruebas de Interfaz (Selenium):** Estas pruebas han verificado la funcionalidad y la experiencia del usuario en la interfaz del sistema, asegurando su correcto funcionamiento en distintos escenarios.
+
+Posteriormente, se someten a procesos de integración continua, incluyendo pruebas de formato (usando Black Formatter), versiones de build y tests de Codacy, garantizando así la robustez y consistencia del código.
+
+### Despliegue y Versionado
+
+En cuanto al despliegue y versionado del proyecto, antes de los milestones, la rama "develop" se mergea con la rama principal "main", desplegando automáticamente la aplicación en Docker y Render, y generando una nueva versión del producto, marcada con un nuevo tag. Este enfoque permite un despliegue regular y controlado del producto finalizado.
+
+### Cambio Propuesto: Inicio de Sesión con Correo Electrónico
+1. Análisis y Planificación:
+> * Se evalúa la posibilidad de permitir el inicio de sesión con el correo electrónico en lugar del nombre de usuario utilizando el sistema de registro de usuarios proporcionado por Django.
+> * Se identifica que esta modificación puede implicar ajustes en la lógica de autenticación y en las vistas relacionadas con el registro y el inicio de sesión.
+2. Planificación Detallada:
+> * Se planifica la modificación en la lógica de autenticación en el backend para aceptar correos electrónicos como credenciales de inicio de sesión utilizando el modelo User por defecto de Django.
+3. Implementación del Cambio:
+> * El encargado de implementar la nueva funcionalidad crea una rama llamada “feature/email-inicio-sesion” a partir de la rama “develop”.
+> * En ella, se trabaja en la modificación de la lógica de autenticación en el backend para admitir el inicio de sesión con el correo electrónico y se realiza una adaptación en las vistas correspondientes al inicio de sesión para permitir el uso del correo electrónico como credencial.
+> * Los commits realizados deben ser funcionales y siguiendo el estándar “conventional commits”
+4. Pruebas y Verificación:
+> * Respecto a los tests, se comunica con un compañero que no haya trabajado en el mismo subsistema (autenticación en este caso) y se llevan a cabo pruebas exhaustivas para garantizar que el inicio de sesión con el correo electrónico utilizando el sistema de registro de usuarios por defecto de Django funcione correctamente.
+5. Revisión y Pull Request:
+> * Se crea una pull request siguiendo los estándares establecidos para revisar los cambios propuestos.
+> * Dos revisores, uno del mismo grupo y otro del grupo colaborador, revisan los cambios y la integración propuesta.
+> * La descripción detallada incluye los cambios realizados, los pasos para verificarlos y los casos de prueba utilizados.
+> * Labels apropiados asignados
+> * Enlazar con la incidencia creada para esta funcionalidad y asignar el estado en el kanban del equipo
+6. Integración Continua:
+> * La pull request pasa por los flujos de integración continua: formato del código (Black Formatter), versiones de build (3.8 y 3.9) y tests de calidad (Codacy).
+> * Una vez aprobada, se mergea con la rama "develop".
+7. Despliegue en Producción:
+> * Posteriormente, se realiza la fusión con "main" para desplegar la nueva versión del sistema en producción.
+> * La rama "main" se despliega en Docker y en Render.
+> * Se actualiza la documentación si es necesario y se comunica el cambio a los usuarios.
+
 
 ## Entorno de desarrollo
 El entorno de desarrollo que se ha usado dentro de _zambrano-part-1_ ha sido _Visual Studio Code_, concretamente la versión 1.85.1. Al estar bastante familiarizados con esta IDE, llegamos a ese acuerdo. Además, al aprender a usar Decide usando Ubuntu, los miembros de decide-part-zambrano-1 han decidido usar distribuciones de Linux para trabajar.
