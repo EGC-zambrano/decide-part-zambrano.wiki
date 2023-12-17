@@ -41,7 +41,7 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 * [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
 * [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
 
-## Resumen ejecutivo (800 palabras aproximadamente)
+## Resumen ejecutivo
 Este resumen ejecutivo servirá para describir de una forma general los distintos aspectos que han formado parte de nuestro proyecto para la asignatura de Evolución y Gestión de la Configuración impartida en el cuarto año de Ingeniería Informática de Software. El nombre de nuestro proyecto es Decide Zambrano. El proyecto está realizado en forma de colaboración entre dos grupos distintos, que los llamamos como dos partes: Part Zambrano 1 y Part Zambrano 2. Este documento pertenece a Part Zambrano 1.
 
 Part Zambrano 1 está formado por seis miembros del equipo de desarrollo que aparecen en la tabla de arriba, y somos: Aurora Navas Jiménez, María Núñez Reyes, Félix Ángel Gudiel Güemes, Samuel Luis Rodríguez Maness y Álvaro Rodríguez García. Formamos parte del Grupo 1 y del Grupo 3, en específico del grupo 3 para EGC en el curso académico 2023/2024. Las coordinadoras de nuestro grupo son Aurora Navas y María Núñez, y han mantenido contacto con el equipo de desarrollo y con los coordinadores de la otra parte mediante la aplicación de Discord.
@@ -65,7 +65,7 @@ Finalmente, en el apartado de conclusiones y trabajo futuro, de destacarán las 
 
 
 
-### Descripción del sistema (1.500 palabras aproximadamente)
+## Descripción del sistema
 Este proyecto es un fork de la plataforma de voto electrónico Decide que está desarrollada en Django, un framework de desarrollo web con licencia de software libre permisiva MPL (no copy-left) escrito en Python. La plataforma, en cambio, tiene licencia copyleft AGPL-3.0.
 
 El **funcionamiento básico** de la aplicación es el siguiente:
@@ -120,14 +120,118 @@ Ambos grupos hemos implementado múltiples **funcionalidades y mejoras** a la ap
 
 * **Opiniones.** Los usuarios que pertenezcan al censo de una determinada votación pueden dejar comentarios anónimos en una sala de chat de dicha votación, permitiendo dejar feedback al respecto.
 
-### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
 
-### Entorno de desarrollo (800 palabras aproximadamente)
-Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
+## Entorno de desarrollo
+El entorno de desarrollo que se ha usado dentro de _zambrano-part-1_ ha sido _Visual Studio Code_, concretamente la versión 1.85.1. Al estar bastante familiarizados con esta IDE, llegamos a ese acuerdo. Además, al aprender a usar Decide usando Ubuntu, los miembros de decide-part-zambrano-1 han decidido usar distribuciones de Linux para trabajar.
 
-### Ejercicio de propuesta de cambio
+Puesto que Decide está programado usando _Django_, _Python_ (versión 3.10.12) es nuestro lenguaje de programación, junto a _HTML_ y _JavaScript_. Adicionalmente, todos los integrantes de ambos _parts_ deben usar la extensión _Black Formatter_ en _Visual Studio Code_, dado que en nuestra integración continua, uno de los “checks” al hacer una Pull Request a la rama _develop_, es el uso de dicho formateador de código.
+
+Respecto al gestor base de datos usados, el utilizado ha sido _PostgreSQL_, concretamente la versión 14.10.
+
+A continuación, mostraremos las instrucciones a seguir para la instalación de decide-part-zambrano en su máquina local:
+1. Instale las principales dependencias del proyecto:
+```
+sudo apt update
+sudo apt install python3.10 python3.10-dev python3.10-venv python3-pip
+sudo apt install postgresql libpq-dev
+```
+2. Si no tiene _Git_ instalado en su máquina ejecute los siguientes comandos:
+```
+sudo apt install git
+git config --global user.name "[[nombre]]" 
+git config --global user.email [[email]]
+```
+> Si necesita generar una clave SSH para usar su cuenta de GitHub en local, siga las instrucciones de este enlace https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account
+
+3. Para crear la base de datos en _PostgreSQL_:
+```
+sudo su - postgres
+psql -c "create user decideuser with password 'decidepass123'"
+psql -c "create database decidedb owner decideuser"
+exit
+```
+4. A continuación, clone nuestro repositorio:
+```
+git clone https://github.com/EGC-zambrano/decide-part-zambrano.git
+```
+5. Navegue hacia el directorio donde ha clonado el repositorio y cree un entorno virtual de Python:
+```
+python3.10 -m venv env
+source egcenv/bin/activate
+```
+6. Instale las dependencias de la aplicación web (en el directorio raíz):
+```
+pip install -r requirements.txt
+```
+7. Cree el archive local_settings.py de la siguiente manera:
+```
+cd decide
+nano local_settings.py
+```
+8. Copie el siguiente contenido y péguelo dentro del archivo:
+```
+ALLOWED_HOSTS = ["*"]
+
+# Modules in use, commented modules that you won't use
+MODULES = [
+    'authentication',
+    'base',
+    'booth',
+    'census',
+    'mixnet',
+    'postproc',
+    'store',
+    'visualizer',
+    'voting',
+]
+
+BASEURL = 'http://localhost:8000'
+
+APIS = {
+    'authentication': BASEURL,
+    'base': BASEURL,
+    'booth': BASEURL,
+    'census': BASEURL,
+    'mixnet': BASEURL,
+    'postproc': BASEURL,
+    'store': BASEURL,
+    'visualizer': BASEURL,
+    'voting': BASEURL,
+}
+
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': 'decidedb',
+        'USER': 'decideuser',
+        'PASSWORD': 'decidepass123',
+        'HOST': 'localhost',
+        'PORT': '5432',
+    }
+}
+
+# number of bits for the key, all auths should use the same number of bits
+KEYBITS = 256
+```
+9. Cree un super usuario para poder acceder al panel de administrador de Decide (en el mismo directorio que local_settings.py):
+```
+python manage.py createsuperuser
+Username: admin
+Email: admin@admin.com
+Password: admin
+Password: admin
+```
+10. Haga las migraciones y ejecute la aplicación:
+```
+python manage.py makemigrations
+python manage.py migrate
+python manage.py runserver
+```
+Y tras este tutorial, ya puede disfrutar de Decide. ¡A votar!
+## Ejercicio de propuesta de cambio
 Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
 
-### Conclusiones y trabajo futuro
+## Conclusiones y trabajo futuro
 Se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
