@@ -242,7 +242,7 @@ Como título habrá que poner:
 feature -> zambrano1-> voting -> d-hont
 
 Aquí también debemos asignarnos al issue, así como debemos asignar las etiquetas correspondientes a este mismo issue.
-A parit de aqui, y habiendo usado el apartado anterior para obtener el entorno de desarrollo, podremos crear nuestra nueva rama para poder desarrollar la nueva funcionalidad. Pero antes de nada deberemos configurar la extensión BlackFormatter. Esta se instala en las extensiones de VS-Code:
+A partir de aquí, y habiendo usado el apartado anterior para obtener el entorno de desarrollo, podremos crear nuestra nueva rama para poder desarrollar la nueva funcionalidad. Pero antes de nada deberemos configurar la extensión BlackFormatter. Esta se instala en las extensiones de VS-Code:
 
 ![Black Formatter](https://i.imgur.com/drNBY62.png)
 
@@ -252,7 +252,7 @@ Y habrá que configurarla en el propio VS-Code usando:
 "python.formatting.provider": "black",
 "editor.formatOnSave": true
 ```
-Ahora que ya tenemos creado el issuey configurardo el formateador de codigo, debemos abrir una rama para trabajar en la nueva funcionalidad. Esta rama podemos abrirla usando:
+Ahora que ya tenemos creado el issue y configurado el formateador de codigo, debemos abrir una rama para trabajar en la nueva funcionalidad. Esta rama podemos abrirla usando:
 ```git checkout -b feature/d-hont-voting```
 Esta ramá habrá que vincularla una vez que esté en remoto con el issue que hemos creado anteriormente.
 A partir de aqui haremos los cambios convenientes para integrar nuestra funcionalidad. Todo ello realizando commits atómicos y descriptivos que representen cambios lógicos y funcionales. Dividiendo el trabajo en unidades pequeñas y significativas, y realizando commits cuando cada parte esté completa y funcione correctamente.
