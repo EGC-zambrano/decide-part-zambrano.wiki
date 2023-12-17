@@ -43,10 +43,10 @@ Finalmente se detallará como implementar un nuevo cambio desde 0 siguiendo las 
 ### Descripción del sistema (1.500 palabras aproximadamente)
 Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
 
-### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 En este apartado se tratarán de explicar todos los aspectos que influyen en cómo ha trabajado el equipo para gestionar el codigo, las incidencias y la integración de características, entre otras cosas.
 
-**Gestión de Código y Políticas de Integración**
+### Gestión de Código y Políticas de Integración
 
 Nuestro enfoque principal para la gestión de código y las políticas de integración se basa en un implementacion simplificada de GitFlow adaptada a nuestras necesidades particulares. Este modelo implica un flujo de trabajo estructurado, donde mantenemos una rama "main" estable y donde se encuentra la última versión del código, una rama "develop" para la integración continua y la evolución del código durante el transcurso de un conjunto de incrementos funcionales que, en un futuro, pueden dar a una nueva versión del software, y ramas "feature" que se utilizan para desarrollar nuevas funcionalidades.
 
@@ -54,7 +54,7 @@ Las revisiones de código son fundamentales para asegurar la calidad y coherenci
 
 En términos de pruebas automatizadas, nuestro enfoque es adaptativo a cada característica. Dependiendo de la naturaleza de la funcionalidad, se ejecutan pruebas específicas, como pruebas de API simples o pruebas de interfaz de usuario más complejas con herramientas como Selenium. Estas pruebas garantizan la integridad y el funcionamiento correcto de las nuevas características antes de la integración con el código principal.
 
-**Gestión de Incidencias e Integración Continua**
+### Gestión de Incidencias e Integración Continua
 
 La gestión de incidencias y la integración continua, junto a las políticas de gestión de código definen el proceso general de implementación de características y resolución de incidencias. En nuestro proyecto la gestión de incidencias se ha estructurado para priorizar y resolver problemas de manera eficiente, minimizando las incidencias con un nivel de complejidad demasiado bajo y tratando de extender cualquier incidencia encontrada dentro de una de las ya definidas si es posible, con el objetivo de centralizar la información y reducir la complejidad del análisis del estado del proyecto, a la vez que se facilita el trabajo con una Kanban Board al agrupar la información en elementos de alto nivel.
 
@@ -75,7 +75,7 @@ Por otra parte, la Integración Continua es un pilar esencial en nuestro proceso
 - Formato de Código: Uso de herramientas de linting para mantener el código conforme a los estándares definidos y formatear archivos según las directrices 
 - Cobertura: Validación para garantizar que las nuevas características aumenten la cobertura global del código y cumplan con los estándares mínimos de cobertura.
 
-**Políticas de Despliegue y Entrega**
+### Políticas de Despliegue y Entrega
 
 El despliegue en producción se ejecuta semiautomáticamente. Cuando nuevos cambios alcanzan la rama "main", se ejecuta un script a través de github actions que despliega automáticamente en Render la última versión del código en esta rama. Además, al crear una nueva tag (manualmente), se genera una release con el mismo nombre y se construye una imagen de Docker que se puede encontrar disponible en el repositorio. Dicha imagen esta almacenada en el repositorio de imágenes en GitHub.
 
@@ -87,7 +87,7 @@ Además, la Integración Continua, mediante sus procesos de despliegue, formato 
 
 En resumen, estas prácticas y políticas garantizan un proceso de desarrollo sólido y estructurado, enfocado en la calidad y eficiencia en cada etapa, desde la gestión del código hasta el despliegue en un entorno de producción estable y seguro.
 
-**Ejemplo de Cambio Propuesto: Implementación de un Nuevo Tipo de Votación con Opciones de Imágenes**
+### Ejemplo de Cambio Propuesto: Implementación de un Nuevo Tipo de Votación con Opciones de Imágenes
 
 Para ilustrar nuestro proceso de desarrollo, consideremos la solicitud de implementar un nuevo tipo de votación que incluya opciones de imágenes en lugar de texto. Siguiendo nuestras políticas y procesos establecidos para la gestión de código, la integración de características y la resolución de incidencias, abordamos este cambio con un enfoque sistemático y estructurado.
 Identificación y Creación de la Incidencia:
@@ -112,11 +112,11 @@ Integración Continua y Despliegue:
 
 Validación y Despliegue en Producción: Después de las pruebas en el entorno de desarrollo, se procede con la validación final. Al alcanzar un nivel aceptable de validación, se fusiona la rama "develop" con "main". Esto desencadena automáticamente el despliegue de esta nueva característica en el entorno de producción de manera semiautomática.
 
-### Entorno de desarrollo (800 palabras aproximadamente)
+## Entorno de desarrollo (800 palabras aproximadamente)
 Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
 
-### Ejercicio de propuesta de cambio
+## Ejercicio de propuesta de cambio
 Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
 
-### Conclusiones y trabajo futuro
+## Conclusiones y trabajo futuro
 Se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
