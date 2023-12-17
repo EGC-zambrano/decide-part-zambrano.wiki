@@ -43,7 +43,7 @@ Finalmente se detallará como implementar un nuevo cambio desde 0 siguiendo las 
 ### Descripción del sistema (1.500 palabras aproximadamente)
 Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
 
-## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+## Visión global del proceso de desarrollo
 En este apartado se tratarán de explicar todos los aspectos que influyen en cómo ha trabajado el equipo para gestionar el codigo, las incidencias y la integración de características, entre otras cosas.
 
 ### Gestión de Código y Políticas de Integración
