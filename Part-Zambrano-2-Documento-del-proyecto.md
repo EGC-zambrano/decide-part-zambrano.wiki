@@ -53,6 +53,26 @@ Las revisiones de código son fundamentales para asegurar la calidad y coherenci
 
 En términos de pruebas automatizadas, nuestro enfoque es adaptativo a cada característica. Dependiendo de la naturaleza de la funcionalidad, se ejecutan pruebas específicas, como pruebas de API simples o pruebas de interfaz de usuario más complejas con herramientas como Selenium. Estas pruebas garantizan la integridad y el funcionamiento correcto de las nuevas características antes de la integración con el código principal.
 
+#### Gestión de Incidencias e Integración Continua
+La gestión de incidencias y la integración continua, junto a las políticas de gestión de código definen el proceso general de implementación de características y resolución de incidencias. En nuestro proyecto la gestión de incidencias se ha estructurado para priorizar y resolver problemas de manera eficiente, minimizando las incidencias con un nivel de complejidad demasiado bajo y tratando de extender cualquier incidencia encontrada dentro de una de las ya definidas si es posible, con el objetivo de centralizar la información y reducir la complejidad del análisis del estado del proyecto, a la vez que se facilita el trabajo con una Kanban Board al agrupar la información en elementos de alto nivel.
+
+Los dos equipos llegaron al concenso de dividir las incidencias en dos categorías principales: "bug" y "feature", cada una con sus plantillas específicas que cubren los detalles que se han considerados necesarios para cada uno de estos casos. También se incluye una asignación de etiquetas de prioridad ("Alta", "Media", "Baja") que facilita la clasificación y resolución ordenada de problemas.
+
+Un proceso normal de gestión de una incidencia "feature" en nuestro repositorio seria el siguiente:
+- Identificación de una posible mejora del sistema.
+- Creación de incidencia tipo "feature" con una etiqueta de prioridad segun la urgencia de su implementación y asignación a un developer y un tester.
+- Creación de una nueva rama a partir de la rama feature.
+- Una vez se cumplen con todos los criterios necesarios se fusiona con la rama develop y se cierra la incidencia.
+
+Si durante el proceso anterior se encuentran problemas con la tarea que está desarrollando, esta se podrá plasmar en la misma issue, comenzando una discusión de posibles soluciones al problema. Si el problema afecta no solo a la rama de desarrollo, sino que es un bug generalizado, se crea una incidencia nueva, que podrá o no resolverse en la misma rama dependiendo de la complejidad y de la iniciativa de aquel que la encuentre. Si el problema es encontrado por un revisor, la discusión dará lugar dentro de la pull request.
+
+Los procesos de resolución de bugs son similares a los de caracterícticas, con la diferencia de que no necesitarán siempre de una rama nueva, o si su urgencia es mayor, no necesitarán esperar a una nueva mayor o minor release para ser incluidos en la rama main, ya que se podrá crear una rama bugfix para atajar cuanto antes el problema.
+
+Por otra parte, la Integración Continua es un pilar esencial en nuestro proceso de desarrollo. Para cada Pull Request y actualización en las ramas "develop" y "main", se ejecutan procesos automatizados de CI, que tienen como objetivo minimizar el peligro de introducir errores a ramas estables o semi-estables (develop):
+- Despliegue: Verificación exhaustiva para garantizar el funcionamiento correcto de la aplicación y la aprobación de todas las 
+- Formato de Código: Uso de herramientas de linting para mantener el código conforme a los estándares definidos y formatear archivos según las directrices 
+- Cobertura: Validación para garantizar que las nuevas características aumenten la cobertura global del código y cumplan con los estándares mínimos de cobertura.
+
 ### Entorno de desarrollo (800 palabras aproximadamente)
 Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
 
