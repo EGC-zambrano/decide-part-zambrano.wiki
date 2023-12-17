@@ -310,4 +310,13 @@ Ahora, podemos proceder a publicar esta nueva PR. En ella tendremos que vincular
 Cuando esto suceda se cerrará la rama, y se resolverá a issue, terminando así todo el proceso de creacion de una funcionalidad nueva.
 
 ## Conclusiones y trabajo futuro
-Se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
+
+Para empezar, podemos comentar los logros que hemos conseguido realizar a este proyecto, tales como la modernización y la creación de nuevas y potentes características para la exístete aplicación de votaciones de decide. Hemos conseguido implementar como equipo prácticamente todas las características propuestas cooperando y ayudándonos entre nosotros.
+
+Durante todo este proyecto también hemos aprendido nuevas herramientas y habilidades desconocidas para la mayoría de nosotros, donde se puede destacar la Integración de equipos y la gestión de la configuración. Así como herramientas, como Django.
+
+Desde nuestro punto de vista hemos abordado el proyecto de una forma correcta. Cada persona ha contribuido a este proyecto de la forma esperada y consensuada en las reuniones, lo que ha permitido completar todas las tareas propuestas en el tiempo estimado a ello, sin que se haya producido ningún retraso o incidencia de manera grave. 
+
+Para el trabajo futuro de este proyecto, en primer lugar, habría que tratar mejoras pendientes que no han podido salir adelante debido al limitado tiempo de este proyecto, como una gestión de usuarios más extensa o una mejora del sistema de votaciones y recuentos de votos para hacerlo más eficiente. Así como una refactorización de código para que sea más legible.
+
+Una de las cosas a mejorar para futuros proyectos es el uso de técnicas de clean code, debido a que muchos usuarios trabajando en el mismo código puede dar lugar a confusión, errores, fallos… Esto también nos hubiera ahorrado bastante tiempo en entender el código y evitar colisiones o fallos. 
