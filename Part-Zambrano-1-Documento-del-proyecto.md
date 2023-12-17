@@ -235,7 +235,7 @@ Y tras este tutorial, ya puede disfrutar de Decide. ¡A votar!
 
 En la primera fase se propondrá el nuevo cambio, es decir, la nueva funcionalidad en el repositorio de Zambrano-part. Para ello se empezará escribiendo la nueva funcionalidad como un nuevo issue en el repositorio, donde seleccionaremos “Feature request”, y aparecerá una plantilla que debemos rellenar para solicitar esta nueva funcionalidad.
 
-![Issue example](https://imgur.com/3TkHxUN)
+![Issue example](https://i.imgur.com/pcj1MpW.png)
 
 Vamos a poner el ejemplo de solicitar una nueva funcionalidad de votos por el sistema D’Hont.
 Como título habrá que poner:
@@ -244,7 +244,7 @@ feature -> zambrano1-> voting -> d-hont
 Aquí también debemos asignarnos al issue, así como debemos asignar las etiquetas correspondientes a este mismo issue.
 A parit de aqui, y habiendo usado el apartado anterior para obtener el entorno de desarrollo, podremos crear nuestra nueva rama para poder desarrollar la nueva funcionalidad. Pero antes de nada deberemos configurar la extensión BlackFormatter. Esta se instala en las extensiones de VS-Code:
 
-![Black Formatter](https://imgur.com/c07eoqt)
+![Black Formatter](https://i.imgur.com/drNBY62.png)
 
 Y habrá que configurarla en el propio VS-Code usando:
 
