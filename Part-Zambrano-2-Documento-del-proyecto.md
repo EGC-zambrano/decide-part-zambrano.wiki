@@ -34,7 +34,7 @@ Para lograr realizar un trabajo eficiente, dinámico y gestionar la gran cantida
 
 De manera más detallada se explicará en en apartado de **Descripcion del sistema** qué cambios se han realizado, con qué motivación, que dificultades técnicas se han encontrado, como se han soluciado, cómo se han integrado con el resto del sistema y cómo estos se relacionan con el sistema previo al comienzo de este proyecto así como con los cambios realizados por Part Zambrano 1.
 
-En el apartado de **Visión global del proceso de desarrollo** se detallará que metodología y que herramientas se han utilizado para la integración de características, ya sean estas humanas o automatizadas mediante un servidor de CI. Así pues se hablará tabmién de las políticas de código y gestión de incidencias, danto por tanto una visión general del proceso completo necesario para integrar una nueva característica en el sistema y terminar desplegando esta en un servidor de producción.
+En el apartado de **Visión global del proceso de desarrollo** se detallará que metodología y que herramientas se han utilizado para la integración de características, ya sean estas humanas o automatizadas mediante un servidor de CI. Así pues se hablará también de las políticas de código y gestión de incidencias, dando por tanto una visión general del proceso completo necesario para integrar una nueva característica en el sistema y terminar desplegando esta en un servidor de producción.
 
 Posteriormente se detallará los distintos entornos de trabajo y de pruebas locales de los que han hecho uso el equipo, en la sección de **Entorno de desarrollo**, donde se darán instrucciones para su instalación y puesta en marcha del proyecto Decide realizado por Part Zambrano.
 
