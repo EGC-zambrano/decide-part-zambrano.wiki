@@ -87,6 +87,31 @@ Además, la Integración Continua, mediante sus procesos de despliegue, formato 
 
 En resumen, estas prácticas y políticas garantizan un proceso de desarrollo sólido y estructurado, enfocado en la calidad y eficiencia en cada etapa, desde la gestión del código hasta el despliegue en un entorno de producción estable y seguro.
 
+**Ejemplo de Cambio Propuesto: Implementación de un Nuevo Tipo de Votación con Opciones de Imágenes**
+
+Para ilustrar nuestro proceso de desarrollo, consideremos la solicitud de implementar un nuevo tipo de votación que incluya opciones de imágenes en lugar de texto. Siguiendo nuestras políticas y procesos establecidos para la gestión de código, la integración de características y la resolución de incidencias, abordamos este cambio con un enfoque sistemático y estructurado.
+Identificación y Creación de la Incidencia:
+
+- Identificación de la Mejora: A partir de la observación de la necesidad de enriquecer el sistema de votación, se identifica la oportunidad de implementar un nuevo tipo de votación con opciones basadas en imágenes en lugar de texto.
+
+- Creación de Incidencia Tipo "Feature": Se crea una incidencia del tipo "feature" en nuestro repositorio, detallando la descripción de la funcionalidad propuesta, asignando una etiqueta de prioridad acorde a la urgencia y asignando roles a los responsables del desarrollo y prueba de esta característica.
+
+Proceso de Desarrollo y Gestión de Código:
+
+- Creación de una Rama Nueva: A partir de la incidencia, se crea una nueva rama específica para el desarrollo de esta funcionalidad basada en imágenes para la votación.
+
+- Iteraciones y Pruebas Automatizadas: Durante el desarrollo, se llevan a cabo iteraciones para implementar las opciones de votación con imágenes. Se realizan pruebas automatizadas adaptativas a esta nueva funcionalidad, que incluyen pruebas de interacción con el usuario, asegurando su correcto funcionamiento y validando la integridad del código.
+
+- Pull Request y Revisión de Código: Una vez se han completado las iteraciones y se considera que la funcionalidad está lista para la integración, se abre una Pull Request que sigue el flujo definido por GitFlow. Se requieren al menos dos aprobaciones por parte de revisores antes de la fusión con la rama "develop".
+
+Integración Continua y Despliegue:
+
+- Pruebas de Integración Continua: La Pull Request pasa por los procesos automatizados de Continuous Integration (CI) que garantizan la estabilidad y calidad del código. Esto incluye pruebas de despliegue, formato de código y verificación de la cobertura de pruebas.
+
+- Fusión y Despliegue: Una vez que la Pull Request es aprobada y supera con éxito los procesos de integración continua, se fusiona con la rama "develop". Tras esta fusión, se despliega automáticamente en el entorno de desarrollo para pruebas finales y validación.
+
+Validación y Despliegue en Producción: Después de las pruebas en el entorno de desarrollo, se procede con la validación final. Al alcanzar un nivel aceptable de validación, se fusiona la rama "develop" con "main". Esto desencadena automáticamente el despliegue de esta nueva característica en el entorno de producción de manera semiautomática.
+
 ### Entorno de desarrollo (800 palabras aproximadamente)
 Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
 
