@@ -313,7 +313,7 @@ Cuando esto suceda se cerrará la rama, y se resolverá a issue, terminando así
 
 ## Conclusiones y trabajo futuro
 
-Para empezar, podemos comentar los logros que hemos conseguido realizar a este proyecto, tales como la modernización y la creación de nuevas y potentes características para la exístete aplicación de votaciones de decide. Hemos conseguido implementar como equipo prácticamente todas las características propuestas cooperando y ayudándonos entre nosotros.
+Para empezar, podemos comentar los logros que hemos conseguido realizar a este proyecto, tales como la modernización y la creación de nuevas y potentes características para la existente aplicación de votaciones de decide. Hemos conseguido implementar como equipo prácticamente todas las características propuestas cooperando y ayudándonos entre nosotros.
 
 Durante todo este proyecto también hemos aprendido nuevas herramientas y habilidades desconocidas para la mayoría de nosotros, donde se puede destacar la Integración de equipos y la gestión de la configuración. Así como herramientas, como Django.
 
