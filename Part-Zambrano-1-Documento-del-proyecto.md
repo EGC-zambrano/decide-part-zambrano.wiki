@@ -165,7 +165,7 @@ source egcenv/bin/activate
 ```
 pip install -r requirements.txt
 ```
-7. Cree el archive local_settings.py de la siguiente manera:
+7. Cree el archivo local_settings.py de la siguiente manera:
 ```
 cd decide
 nano local_settings.py
