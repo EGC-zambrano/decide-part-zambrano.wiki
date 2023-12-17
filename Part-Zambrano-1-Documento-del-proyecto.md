@@ -320,3 +320,5 @@ Desde nuestro punto de vista hemos abordado el proyecto de una forma correcta. C
 Para el trabajo futuro de este proyecto, en primer lugar, habría que tratar mejoras pendientes que no han podido salir adelante debido al limitado tiempo de este proyecto, como una gestión de usuarios más extensa o una mejora del sistema de votaciones y recuentos de votos para hacerlo más eficiente. Así como una refactorización de código para que sea más legible.
 
 Una de las cosas a mejorar para futuros proyectos es el uso de técnicas de clean code, debido a que muchos usuarios trabajando en el mismo código puede dar lugar a confusión, errores, fallos… Esto también nos hubiera ahorrado bastante tiempo en entender el código y evitar colisiones o fallos. 
+
+En resumen, este proyecto ha sido un éxito en términos de colaboración, aprendizaje y cumplimiento de objetivos. Hemos reconocido las áreas de mejora e identificamos claramente las direcciones para el progreso futuro, lo que nos da lecciones y puntos de enfoque para los proyectos que realicemos en un futuro.
