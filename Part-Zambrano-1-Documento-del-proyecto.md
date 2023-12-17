@@ -253,9 +253,11 @@ Y habrá que configurarla en el propio VS-Code usando:
 "editor.formatOnSave": true
 ```
 Ahora que ya tenemos creado el issue y configurado el formateador de codigo, debemos abrir una rama para trabajar en la nueva funcionalidad. Esta rama podemos abrirla usando:
-```git checkout -b feature/d-hont-voting```
-Esta ramá habrá que vincularla una vez que esté en remoto con el issue que hemos creado anteriormente.
-A partir de aqui haremos los cambios convenientes para integrar nuestra funcionalidad. Todo ello realizando commits atómicos y descriptivos que representen cambios lógicos y funcionales. Dividiendo el trabajo en unidades pequeñas y significativas, y realizando commits cuando cada parte esté completa y funcione correctamente.
+```
+git checkout -b feature/d-hont-voting
+```
+Esta rama habrá que vincularla una vez que esté en remoto con el issue que hemos creado anteriormente.
+A partir de aquí, haremos los cambios convenientes para integrar nuestra funcionalidad. Todo ello realizando commits atómicos y descriptivos que representen cambios lógicos y funcionales. Dividiendo el trabajo en unidades pequeñas y significativas, y realizando commits cuando cada parte esté completa y funcione correctamente.
 ```
 git add archivos_modificados
 ```
