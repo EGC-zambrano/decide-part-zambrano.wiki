@@ -230,6 +230,7 @@ python manage.py migrate
 python manage.py runserver
 ```
 Y tras este tutorial, ya puede disfrutar de Decide. ¡A votar!
+
 ## Ejercicio de propuesta de cambio
 Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
 
