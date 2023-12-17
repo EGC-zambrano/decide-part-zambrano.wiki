@@ -280,7 +280,7 @@ O si solo queremos hacer los test de voting, podríamos hacer:
 ```
 ./manage.py test voting
 ```
-Tambíen se pordrá crear otro tipo de tests como los de carga, usando la herramienta loscust. Y para ejecutarlos simplemente podemos hacer:
+Tambíen se podrá crear otro tipo de tests como los de carga, usando la herramienta locust. Y para ejecutarlos simplemente podemos hacer:
 ```
 locust TestDHont
 ```
@@ -294,9 +294,9 @@ git pull
 git checkout feature/d-hont-voting
 git merge develop
 ```
-El sigueinte paso es hacer la Pull Request en sí. Para ello es necesario seguir un formato concreto, en el caso de la funcionalidad de D’Hont podría ser:
+El siguiente paso es hacer la Pull Request en sí. Para ello es necesario seguir un formato concreto, en el caso de la funcionalidad de D’Hont podría ser:
 
-Titulo: Feature/D-Hont voting
+Title: Feature/D-Hont voting
 
 Description: This Pull Request aims to add a D’hont tally option to votes, doing the propper tally and post-process taking into account the different districts of the census.
 
