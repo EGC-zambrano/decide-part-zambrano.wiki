@@ -2,13 +2,12 @@ Esta es una plantilla propuesta para llevar el diario del equipo. Esta plantilla
 
 Es importante que no haga un diario con todas las decisiones que tome, solo incluya las que sean de interés para el desarrollo del proyecto en equipo
 
-# Nombre del proyecto, por ejemplo: decide-full-guadalquivir-1
-(usar el nombra del proyecto siguiendo el patrón indicado)
-* grupo X (1, 2 o 3 según corresponda)
-* Curso escolar: 2021/2022
+# Decide-Part-Zambrano-2
+* grupo 1
+* Curso escolar: 2023/2024
 * Asignatura: Evolución y gestión de la configuración
 ## Miembros del grupo (en orden alfabético según apellido): 
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
+* [Chasco Barry, Marco](https://github.com/Marchabar)
 * [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
 * [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
 * [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
