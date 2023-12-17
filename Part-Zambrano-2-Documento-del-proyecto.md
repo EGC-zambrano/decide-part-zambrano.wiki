@@ -4,7 +4,7 @@
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Rodriguez Ruiz, Antonio](https://github.com/AntonioRodriguezRuiz) | 15 | 52 | 2225 | 4 | 6 | Foco principal en la coordinación del trabajo dentro del grupo de trabajo y en colaboración con el otro equipo, además de trabajar en la creación de nuevas características, testing de otras, revisiones de trabajo e implementación de scripts para mejorar el proceso de CI.
+[Rodriguez Ruiz, Antonio](https://github.com/AntonioRodriguezRuiz) | 30~35 | 52 | 2225 | 4 | 6 | Foco principal en la coordinación del trabajo dentro del grupo de trabajo y en colaboración con el otro equipo, además de trabajar en la creación de nuevas características, testing de otras, revisiones de trabajo e implementación de scripts para mejorar el proceso de CI.
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
