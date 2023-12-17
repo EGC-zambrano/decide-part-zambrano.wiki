@@ -46,14 +46,14 @@ Se explicará el sistema desarrollado desde un punto de vista funcional y arquit
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 En este apartado se tratarán de explicar todos los aspectos que influyen en cómo ha trabajado el equipo para gestionar el codigo, las incidencias y la integración de características, entre otras cosas.
 
-#### Gestión de Código y Políticas de Integración
+**Gestión de Código y Políticas de Integración**
 Nuestro enfoque principal para la gestión de código y las políticas de integración se basa en un implementacion simplificada de GitFlow adaptada a nuestras necesidades particulares. Este modelo implica un flujo de trabajo estructurado, donde mantenemos una rama "main" estable y donde se encuentra la última versión del código, una rama "develop" para la integración continua y la evolución del código durante el transcurso de un conjunto de incrementos funcionales que, en un futuro, pueden dar a una nueva versión del software, y ramas "feature" que se utilizan para desarrollar nuevas funcionalidades.
 
 Las revisiones de código son fundamentales para asegurar la calidad y coherencia del código. Nuestras Pull Requests se ajustan al flujo establecido por GitFlow, de forma que las ramas feature solo pueden interactuar, ya sea integrando cambios de ella o solicitando la introducción de las características desarrolladas en la misma, con la rama de develop, y a su vez esta con la rama main. Se requieren además al menos dos aprobaciones antes de la fusión de las ramas feature en develop, o de develop en main. Adicionalemente, para ser aprobadas, las Pull Requests deben superar exitosamente los procesos de Continuous Integration (CI), ejecutados mediante GitHub Actions. También se exige que las ramas estén sincronizadas con la rama "develop", minimizando conflictos potenciales y asegurando la estabilidad del código en desarrollo.
 
 En términos de pruebas automatizadas, nuestro enfoque es adaptativo a cada característica. Dependiendo de la naturaleza de la funcionalidad, se ejecutan pruebas específicas, como pruebas de API simples o pruebas de interfaz de usuario más complejas con herramientas como Selenium. Estas pruebas garantizan la integridad y el funcionamiento correcto de las nuevas características antes de la integración con el código principal.
 
-#### Gestión de Incidencias e Integración Continua
+**Gestión de Incidencias e Integración Continua**
 La gestión de incidencias y la integración continua, junto a las políticas de gestión de código definen el proceso general de implementación de características y resolución de incidencias. En nuestro proyecto la gestión de incidencias se ha estructurado para priorizar y resolver problemas de manera eficiente, minimizando las incidencias con un nivel de complejidad demasiado bajo y tratando de extender cualquier incidencia encontrada dentro de una de las ya definidas si es posible, con el objetivo de centralizar la información y reducir la complejidad del análisis del estado del proyecto, a la vez que se facilita el trabajo con una Kanban Board al agrupar la información en elementos de alto nivel.
 
 Los dos equipos llegaron al concenso de dividir las incidencias en dos categorías principales: "bug" y "feature", cada una con sus plantillas específicas que cubren los detalles que se han considerados necesarios para cada uno de estos casos. También se incluye una asignación de etiquetas de prioridad ("Alta", "Media", "Baja") que facilita la clasificación y resolución ordenada de problemas.
@@ -72,6 +72,17 @@ Por otra parte, la Integración Continua es un pilar esencial en nuestro proceso
 - Despliegue: Verificación exhaustiva para garantizar el funcionamiento correcto de la aplicación y la aprobación de todas las 
 - Formato de Código: Uso de herramientas de linting para mantener el código conforme a los estándares definidos y formatear archivos según las directrices 
 - Cobertura: Validación para garantizar que las nuevas características aumenten la cobertura global del código y cumplan con los estándares mínimos de cobertura.
+
+**Políticas de Despliegue y Entrega**
+El despliegue en producción se ejecuta semiautomáticamente. Cuando nuevos cambios alcanzan la rama "main", se ejecuta un script a través de github actions que despliega automáticamente en Render la última versión del código en esta rama. Además, al crear una nueva tag (manualmente), se genera una release con el mismo nombre y se construye una imagen de Docker que se puede encontrar disponible en el repositorio. Dicha imagen esta almacenada en el repositorio de imágenes en GitHub.
+
+Estas prácticas y políticas representan la columna vertebral de nuestro enfoque de desarrollo, garantizando una integración eficiente, gestión efectiva de incidencias y un despliegue seguro en producción.
+
+La implementación de GitFlow, junto con las revisiones de código rigurosas, garantiza una gestión de ramas coherente y un proceso de aprobación bien definido. Las pruebas automatizadas, adaptadas a cada funcionalidad, aseguran la calidad del código mientras que la gestión de incidencias, con su clasificación por tipo y prioridad, permite una resolución ordenada y ágil.
+
+Además, la Integración Continua, mediante sus procesos de despliegue, formato de código y control de cobertura, establece un estándar de calidad constante. El despliegue semiautomático agiliza la entrega en producción, manteniendo al mismo tiempo un nivel de control sobre los cambios que se implementan.
+
+En resumen, estas prácticas y políticas garantizan un proceso de desarrollo sólido y estructurado, enfocado en la calidad y eficiencia en cada etapa, desde la gestión del código hasta el despliegue en un entorno de producción estable y seguro.
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
 Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
