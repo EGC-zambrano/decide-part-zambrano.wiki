@@ -307,7 +307,7 @@ python manage.py makemigrations
 python manage.py migrate
 ```
 
-Ahora, podemos proceder a publicar esta nueva PR. En ella tendremos que vincular nuestra rama y por tanto nuestra issue de la funcionalidad. Además tendremos que seleccionar a dos personas diferentes a el creador de la feature y el creador de los tests, para que aprueben esta PR. Estas dos personas pueden poner comentarios en el caso de que necesiten más explicaciones o vean algun fallo. Solo cuando estás dos personas vean el visto bueno, se podrá completar la PR, y por tanto merger la funcionalidad.
+Ahora, podemos proceder a publicar esta nueva PR. En ella tendremos que vincular nuestra rama y por tanto nuestra issue de la funcionalidad. Además tendremos que seleccionar a dos personas diferentes a el creador de la feature y el creador de los tests, para que aprueben esta PR. Estas dos personas pueden poner comentarios en el caso de que necesiten más explicaciones o vean algun fallo. Solo cuando estás dos personas vean el visto bueno, y cuando la PR pase los tests automáticos integrados, se podrá completar la PR, y por tanto merger la funcionalidad.
 
 Cuando esto suceda se cerrará la rama, y se resolverá a issue, terminando así todo el proceso de creacion de una funcionalidad nueva.
 
