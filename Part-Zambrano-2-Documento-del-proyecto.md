@@ -40,7 +40,7 @@ Posteriormente se detallará los distintos entornos de trabajo y de pruebas loca
 
 Finalmente se detallará como implementar un nuevo cambio desde 0 siguiendo las políticas definidas anteriormente y se discutirán posibles mejoras y trabajo futuro.
 
-### Descripción del sistema (1.500 palabras aproximadamente)
+## Descripción del sistema (1.500 palabras aproximadamente)
 Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
 
 ## Visión global del proceso de desarrollo
