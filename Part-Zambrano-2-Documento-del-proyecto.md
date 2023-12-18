@@ -4,7 +4,7 @@
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Rodriguez Ruiz, Antonio](https://github.com/AntonioRodriguezRuiz) | 30~35 | 52 | 2225-1100 (Formateo de codigo del proyecto en PR #10) | 4 | 6 | Foco principal en la coordinación del trabajo dentro del grupo de trabajo y en colaboración con el otro equipo, además de trabajar en la creación de nuevas características, testing de otras, revisiones de trabajo e implementación de scripts para mejorar el proceso de CI.
+[Rodriguez Ruiz, Antonio](https://github.com/AntonioRodriguezRuiz) | 30~35 | 52 | 2225-1100 (Formateo de codigo del proyecto en PR #10) | 4 | 8 | Foco principal en la coordinación del trabajo dentro del grupo de trabajo y en colaboración con el otro equipo, además de trabajar en la creación de nuevas características, testing de otras, revisiones de trabajo e implementación de scripts para mejorar el proceso de CI.
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
@@ -41,7 +41,60 @@ Posteriormente se detallará los distintos entornos de trabajo y de pruebas loca
 Finalmente se detallará como implementar un nuevo cambio desde 0 siguiendo las políticas definidas anteriormente y se discutirán posibles mejoras y trabajo futuro.
 
 ## Descripción del sistema (1.500 palabras aproximadamente)
-Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
+Este proyecto es un fork de la plataforma de voto electrónico Decide que está desarrollada en Django, un framework de desarrollo web con licencia de software libre permisiva MPL (no copy-left) escrito en Python. La plataforma, en cambio, tiene licencia copyleft AGPL-3.0.
+
+El **funcionamiento básico** de la aplicación es el siguiente:
+* Un administrador (admin) inicia sesión en su cuenta y crea una votación. Esta votación incluye un título, una descripción y una o más preguntas con varias opciones para votar. También tiene que designar un censo para determinar qué usuarios tendrán permiso para votar y cuáles no, y unas autoridades que recuenten los votos posteriormente.
+* El admin abre la votación para que el resto de usuarios puedan votar en una interfaz (cabina de votación) designada para ello, tras iniciar sesión en ella y que el sistema compruebe que tienen permiso para hacerlo.
+* Una vez el admin lo desee, se cierra la votación e inicia el recuento de votos (ambos procesos son distintos). Una vez el recuento sea exitoso, los usuarios podrán visualizar los resultados de la votación en una interfaz, tanto de forma numérica como en gráficas.
+
+La aplicación está formada por múltiples **subsistemas** que manejan funciones específicas. Son independientes entre sí, pero se interconectan implementando una API concreta. Entre paréntesis se enumeran los nombres que tienen dichos subsistemas dentro de la aplicación.
+
+* **Autenticación (authentication).** Se encarga de la autenticación de los usuarios, comprobando que las credenciales que introduzcan sean correctas. Está interconectado con el subsistema de cabina de votación (para autenticar al usuario que inicie sesión en ella) y el subsistema de almacenamiento de votos (para comprobar su validez).
+
+* **Censo (census).** Controla los permisos de los usuarios para votar en votaciones específicas. Para ello, está interconectado con el subsistema de cabina de votación.
+
+* **Votaciones (voting).** Administra las votaciones y sus preguntas, de las cuales existen múltiples tipos y configuraciones. Dada su relevancia dentro del contexto de la aplicación, está interconectado con casi todos los subsistemas: cabina de votación (booth), censo (census), recuento/MixNet (mixnet), almacenamiento de votos (store) y visualización (visualizer).
+
+* **Cabina de votación (booth).** Administra las interfaces donde los usuarios pueden votar, incluyendo los métodos para iniciar sesión. Interconectado con autenticación (para autenticar al usuario) y visualización de resultados (para que este determine de qué cabina mostrar los resultados).
+
+* **Almacenamiento de votos (store).** Gestiona el almacenamiento de los votos de una votación, que están cifrados, concretamente con el método de cifrado ElGamal. Solo está interconectado con votaciones (para saber la estructura de los votos).
+
+* **Recuento/MixNet (mixnet).** Se encarga de la parte criptográfica de la votación y de recontar los votos una vez esta finaliza. La mixnet es una red de ordenadores que generan una clave compartida para cifrar los votos, asegurando que, a la hora de hacer el recuento, solo se puedan descifrar si todas las autoridades implicadas están de acuerdo. En el proceso de recuento cada autoridad barajará los votos antes de descifrar su parte, así que cuando se obtenga el listado de votos no se podrá saber qué votó cada usuario. Interconectado con votaciones (para saber la estructura de los votos).
+
+* **Postprocesado (postproc).** Una vez mixnet recuenta los votos en forma de una lista de números, este subsistema se encarga de traducirlos a un resultado que corresponda al tipo de votación. Por ejemplo, si la votación es de tipo simple contará el número de veces que aparezca cada opción y dará como ganadora a la opción más votada. También aplica otras normas a los resultados, como reglas de paridad. Interconectado con votaciones y visualización de resultados (para enviar dichos resultados).
+
+* **Visualización de resultados (visualizer).** Muestra los resultados de las votaciones en una interfaz de forma gráfica y entendible, con gráficas y tablas. Interconectado con cabina de votación (para determinar de qué cabina sacarlos).
+
+Nuestro grupo, Part Zambrano 2, ha implementado múltiples **funcionalidades y mejoras** a la aplicación, incluyendo:
+
+* **Cambio de contraseña.** Cualquier usuario puede cambiar su contraseña, para ello debe recordar su antigua contraseña.
+
+* **ReCAPTCHA.** Cuando un usuario quiere registrarse o iniciar sesión tendrá que realizar un reCAPTCHA verificando no ser un robot.
+
+* **Login con Google.** Permite iniciar sesión con Google en la aplicación Decide.
+
+* **Login con Github.** Permite iniciar sesión con Github en la aplicación Decide.
+
+* **Rehacer la página de login.** Cambio de la interfaz gráfica y realización de la lógica necesaria para generar el token de sesión.
+
+* **Workflow de Black Formatter.** Workflow que permite el formateo automático del código y realiza un commit en caso de formatear algo. 
+
+* **Workflow de automatización de entrega.** Workflow que realiza una imagen de docker que queda guardada en el repositorio, además al realizar un push con una tag se crea una release automáticamente con dicho tag. 
+
+* **Listado de votaciones.** Permite ver todas las votaciones en las que estás incluído en el censo y su estado (abierta o cerrada).
+
+* **Visualizer.** Cambio en la vista de visualización, añadiendo dos gráficas, una de barras y un pie chart.
+
+* **Cabina de votación para multivoting.** Vista para votación multiopciones, incluyendo el JavaScript correspondiente para el funcionamiento correcto del mismo, y cambio de la paleta de color de la aplicación.
+
+* **Página de inicio.** Creación de la página incial en su totalidad y estandariazación de estilos CSS que se reutilizaran en toda la aplicación.
+
+* **Cerrar sesión.** Implementación de la funcionalidad de cierre de sesión.
+
+* **Opiniones sobre  votaciones.** Implementación de la funcionalidad de opiniones que consiste en la creación del modelo opiniones, formularios del mismo, views, paths el añadido del mismo en el panel del administrador y el frontend correspondiente. 
+ 
+
 
 ## Visión global del proceso de desarrollo
 En este apartado se tratarán de explicar todos los aspectos que influyen en cómo ha trabajado el equipo para gestionar el codigo, las incidencias y la integración de características, entre otras cosas.
