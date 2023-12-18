@@ -32,7 +32,7 @@ El proyecto sobre el que nos basamos para realizar mejoras funcionales en colabo
 
 Para lograr realizar un trabajo eficiente, dinámico y gestionar la gran cantidad de procesos pararelos en el desarrollo de nuestra versión de Decide ha sido necesario definir una serie de reglas y procesos para la gestión de código e incidencias. Estas reglas incluyen pero no se limitan a: El uso de un único repositorio de código para ambos Part Zambrano, una metodología de gestión de incidencias con plantillas y tags definidas, la incorporación de un servidor de integración continua y automatización de tareas, o la definición de reglas de ramas para prevenir accidentes inesperados.
 
-De manera más detallada se explicará en en apartado de **Descripcion del sistema** qué cambios se han realizado, con qué motivación, que dificultades técnicas se han encontrado, como se han soluciado, cómo se han integrado con el resto del sistema y cómo estos se relacionan con el sistema previo al comienzo de este proyecto así como con los cambios realizados por Part Zambrano 1.
+De manera más detallada se explicará en en apartado de **Descripcion del sistema** qué cambios se ha realizado el grupo Part Zambrano 1.
 
 En el apartado de **Visión global del proceso de desarrollo** se detallará que metodología y que herramientas se han utilizado para la integración de características, ya sean estas humanas o automatizadas mediante un servidor de CI. Así pues se hablará también de las políticas de código y gestión de incidencias, dando por tanto una visión general del proceso completo necesario para integrar una nueva característica en el sistema y terminar desplegando esta en un servidor de producción.
 
@@ -86,9 +86,9 @@ Nuestro grupo, Part Zambrano 2, ha implementado múltiples **funcionalidades y m
 
 * **Cabina de votación para multivoting.** Desarrollamos una interfaz específica para votaciones con múltiples opciones, incluyendo el correspondiente JavaScript para garantizar un funcionamiento correcto. También actualizamos la paleta de colores de la aplicación para una experiencia visual mejorada.
 
-* **Página de inicio.** Creamos una página de inicio completa y estandarizamos los estilos CSS en toda la aplicación para garantizar coherencia en la interfaz de usuario.
+* **Página de inicio.** La creación de una página de inicio completa y la estandarización de los estilos CSS en toda la aplicación han sido dos aspectos fundamentales que han contribuido significativamente a mejorar la usabilidad, la estética y la experiencia general del usuario en la plataforma Decide. Estas acciones no solo representan un esfuerzo estético, sino que también están respaldadas por principios sólidos de diseño y desarrollo que buscan optimizar la interacción del usuario y proporcionar un entorno coherente y agradable.
 
-* **Cerrar sesión.** Implementamos la funcionalidad esencial de cierre de sesión, permitiendo a los usuarios finalizar su sesión de manera segura.
+* **Cerrar sesión.** La implementación de la funcionalidad de cerrar sesión ha sido una adición crucial para asegurar la integridad y la seguridad en la experiencia del usuario dentro de la plataforma Decide. Esta característica no solo representa un elemento esencial en términos de gestión de cuentas y seguridad, sino que también refleja nuestro compromiso con proporcionar una interacción fluida y confiable para los usuarios. Al cerrar sesión, un usuario activo puede finalizar su sesión actual de manera segura y, por lo tanto, desconectarse de la plataforma. Este proceso implica varios pasos que garantizan la protección de la cuenta y la privacidad del usuario. 
 
 * **Opiniones sobre  votaciones.** Introducimos una funcionalidad de opiniones, que abarca la creación del modelo de opiniones, formularios correspondientes, vistas, rutas, la inclusión en el panel de administrador y la integración del frontend. Esto ofrece a los usuarios la oportunidad de expresar y compartir sus opiniones sobre las votaciones.
  
