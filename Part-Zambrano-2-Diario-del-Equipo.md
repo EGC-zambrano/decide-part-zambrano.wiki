@@ -158,7 +158,7 @@ Es importante que no haga un diario con todas las decisiones que tome, solo incl
 <ul>
 <li>Acuerdo 2023-04-01: Realización de la wiki del proyecto de github decide-part-zambrano-2</li>
 </ul>
-<ul>
+</ul>
 
 ## ACTA 2023-05
 * Fecha: 18/12/2023
