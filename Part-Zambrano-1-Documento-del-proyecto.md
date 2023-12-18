@@ -4,13 +4,13 @@
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Gudiel Güemes, Félix Ángel](https://github.com/FelixoGudiel) | 30 | 37 | 404| ZZ | II | Verificación de cuenta por correo, integración de Sendgrid y tests de Samuel
-[Navas Jimenez, Aurora](https://github.com/auroranavas) | 24 | 16 | 202 | ZZ | II | Coordinadora del grupo, votación múltiple y tests de María
-[Núñez Reyes, María](https://github.com/marnunrey2) | 40 | 11 | 400 | ZZ | II | Coordinadora del grupo, registro de usuarios, restaurar contraseña olvidada y tests de Aurora
-[Periañez Cabrero, Pablo](https://github.com/pabpercab1) | 34 | 8 | 123 | ZZ | II | Votación con prioridad y tests de Álvaro
-[Rodriguez García, Álvaro](https://github.com/AlvaroRodriguezGarcia-hue) | 13 | 5 | 35 | ZZ | II | Votación booleana
-[Rodriguez Maness, Samuel Luis](https://github.com/samrodman) | 33 | 23 | 304 | ZZ | II | Voto en blanco, reabrir votación y tests de Félix 
-**TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
+[Gudiel Güemes, Félix Ángel](https://github.com/FelixoGudiel) | 30 | 37 | 404| 7 | 3 | Verificación de cuenta por correo, integración de Sendgrid y tests de Samuel
+[Navas Jimenez, Aurora](https://github.com/auroranavas) | 24 | 16 | 202 | 7 | 3 | Coordinadora del grupo, votación múltiple y tests de María
+[Núñez Reyes, María](https://github.com/marnunrey2) | 40 | 11 | 400 | 6 | 3 | Coordinadora del grupo, registro de usuarios, restaurar contraseña olvidada y tests de Aurora
+[Periañez Cabrero, Pablo](https://github.com/pabpercab1) | 34 | 8 | 123 | 7 | 5 | Votación con prioridad y tests de Álvaro
+[Rodriguez García, Álvaro](https://github.com/AlvaroRodriguezGarcia-hue) | 13 | 5 | 35 | 0 | 4 | Votación booleana
+[Rodriguez Maness, Samuel Luis](https://github.com/samrodman) | 33 | 23 | 304 | 6 | 1 | Voto en blanco, reabrir votación y tests de Félix 
+**TOTAL** | 174 | tXX | tYY | tZZ | tII | Descripción breve 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Horas: número de horas empleadas en el proyecto
