@@ -2,37 +2,119 @@ Esta es una plantilla propuesta para llevar el diario del equipo. Esta plantilla
 
 Es importante que no haga un diario con todas las decisiones que tome, solo incluya las que sean de interés para el desarrollo del proyecto en equipo
 
-# Nombre del proyecto, por ejemplo: decide-full-guadalquivir-1
-(usar el nombra del proyecto siguiendo el patrón indicado)
-* grupo X (1, 2 o 3 según corresponda)
-* Curso escolar: 2021/2022
+# Decide-Part-Zambrano-1
+* grupo 3
+* Curso escolar: 2023/2024
 * Asignatura: Evolución y gestión de la configuración
 ## Miembros del grupo (en orden alfabético según apellido): 
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
+* [Gudiel Güemes, Félix Ángel](https://github.com/FelixoGudiel)
+* [Navas Jimenez, Aurora](https://github.com/auroranavas)
+* [Núñez Reyes, María](https://github.com/marnunrey2)
+* [Periañez Cabrero, Pablo](https://github.com/pabpercab1)
+* [Rodriguez García, Álvaro](https://github.com/AlvaroRodriguezGarcia-hue)
+* [Rodriguez Maness, Samuel Luis](https://github.com/samrodman)
 
 # Resumen de total de reuniones empleadas en el equipo
-* Total de reuniones: TR
-* Total de reuniones presenciales: TRP
-* Total de reuniones virtuales: TRV
-* Total de tiempo empleado en reuniones presenciales: TTRP
-* Total de tiempo empleado en reuniones virtuales: TTRP
+* Total de reuniones: 3
+* Total de reuniones presenciales: 0
+* Total de reuniones virtuales: 3
+* Total de tiempo empleado en reuniones presenciales: 0m
+* Total de tiempo empleado en reuniones virtuales: 3h 40m
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
-## ACTA 2021-01
-(_usar el formato año-identificador para poner número al acta. En dicho identificador se recomienda usar un número incremental. La primera reunión deberá tener los acuerdos tomados para el "acta fundacional" según lo que se refleja en el enunciado del proyecto_)
-* Asistentes: A, B, C
+## ACTA 2023-01
+* Fecha: 22/10/2023
+* Duración: 11:00 - 12:40
+* Asistentes:
+<ul>
+<li>Chasco Barry, Marco</li>
+<li>García Aguilar, Javier </li>
+<li>García Casillas, José Miguel </li>
+<li>Gudiel Güemes, Félix Ángel</li>
+<li>Inés González Diánez, Marta</li>
+<li>López Serrano, José María </li>
+<li>Navas Jiménez, Aurora </li>
+<li>Nuñez Reyes, María </li>
+<li>Periáñez Cabrero, Pablo</li>
+<li>Rodríguez Maness, Samuel Luis</li>
+<li>Rodríguez García, Álvaro</li>
+<li>Rodríguez Ruiz, Antonio</li>
+</ul>
 * Acuerdos tomados:
-  * Acuerdo 2021-01-01: redacción del acuerdo
-  * ..
-  * Acuerdo 2021-01-NN: redacción del acuerdo
+  * Acuerdo 2023-01-01: Se ha acordado los coordinadores de cada grupo. 
+    decide-part-zambrano-1: 
+	Navas Jiménez, Aurora 
+        Nuñez Reyes, María 
+    decide-part-zambrano-2:
+	Inés González Diánez, Marta
+        Rodríguez Ruiz, Antonio 
+  * Acuerdo 2023-01-02: Se ha acordado que la comunicación entre los equipos 
+    conformantes del proyecto se realizará a través de los coordinadores de 
+    estos. Más detalles en el documento Acta Fundacional, Punto 1.1
+  * Acuerdo 2023-01-02: Se ha acordado cómo se va a realizar el desarrollo de 
+    las actividades, ambos equipos seguirán las mismas directrices. Más 
+    detalles en el documento Acta Fundacional, Punto 1.2
+  * Acuerdo 2023-01-03: Se ha acordado cómo se va a gestionar el código y se 
+    ha especificado el git workflow. Más detalles en el documento Acta 
+    Fundacional, Punto 1.3
+  * Acuerdo 2023-01-04: Se ha acordado la resolución de conflictos. Se ha 
+    preparado una lista de los conflictos que pueden suceder en el proyecto y 
+    la resolución a los mismos. Más detalles en el documento Acta Fundacional, 
+    Punto 2
+  * Acuerdo 2023-01-05: Se ha acordado de manera general los cambios y mejoras 
+    que se van a realizar al proyecto decide. Más detalles en el documento 
+    ENTREGABLE EVALUACIÓN CONTINUA EVOLUCIÓN Y GESTIÓN DE LA CONFIGURACIÓN 
+    CURSO 2023/2024
 
-## ACTA 2021-02
-* Asistentes: A, B, C
+## ACTA 2023-02
+* Fecha: 28/10/2023
+* Duración: 11:00 - 12:12
+* Asistentes:
+<ul>
+<li>García Casillas, José Miguel </li>
+<li>Inés González Diánez, Marta</li>
+<li>Navas Jiménez, Aurora </li>
+<li>Nuñez Reyes, María </li>
+<li>Rodríguez Ruiz, Antonio</li>
+</ul>
 * Acuerdos tomados:
-  * Acuerdo 2021-02-01: redacción del acuerdo
-  * ..
-  * Acuerdo 2021-02-NN: redacción del acuerdo
+  * Acuerdo 2023-01-01: Se ha acordado los coordinadores de cada grupo. 
+    decide-part-zambrano-1: 
+	Navas Jiménez, Aurora 
+        Nuñez Reyes, María 
+    decide-part-zambrano-2:
+	Inés González Diánez, Marta
+        Rodríguez Ruiz, Antonio 
+  * <html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-2f00f1da-7fff-30b2-ff5b-c7dfe47cf95d"><ul style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:disc;font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1"><p dir="ltr" style="line-height:1.2;margin-top:1pt;margin-bottom:1pt;" role="presentation"><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Acuerdo 2023-02-01:</span><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"> Se ha acordado cuál va a ser la lista de tareas que se van a realizar, cada miembro de los distintos grupos elegirá periódicamente algunas de estas tareas hasta que la tabla quede completamente rellenada.</span></p></li></ul><br /><br /><div dir="ltr" style="margin-left:36pt;" align="left">
+Subsistemas | Tarea | Desarrollador | Dependencias | Test
+-- | -- | -- | -- | --
+Autenticación | Registro de usuarios.( Fácil ) | Maria | No depende | Aurora
+Email al registrarse. ( Medio ) | Félix | Registro de usuarios | Samuel
+Inicio de sesión con Google ( Media ) | Marco | No depende | José Miguel
+
+Cambiar contraseña. ( Fácil / Media )  *Los token de sesión abiertos han de caducar* | Javi | No depende |  
+Cerrar Sesión.( Fácil ) *Los token de sesión abiertos han de caducar* | José Miguel | No depende |  
+Restaurar contraseña olvidada.( Media ) | Álvaro | Depende de cambiar contraseña |  
+Votaciones | Votación múltiple. ( Media ) | Aurora | No depende | Maria
+Votación por prioridad.( Media ) | Pablo | No depende |  
+Votación booleana.( Fácil ) | Álvaro | No depende | Pablo
+Permitir votos en blanco.( Fácil ) | Samuel | No depende | Félix
+Reabrir votación.( Fácil ) | Samuel | No depende | Félix
+Cabina de votación | Homepage( Fácil ) | José Miguel | No depende | Antonio
+Actualizar pagina de login( Fácil ) | Antonio | No depende | Marco
+Ver la lista de votaciones que puedes realizar y el estado de la misma. ( Medio ) | Antonio | No depende | Javi
+Vista votación múltiple( Media ) | Marta | Depende de votación múltiple |  
+Vista votación por prioridad ( Media ) | José Miguel | Depende de votación por prioridad |  
+Vista votación booleana( Fácil ) | Antonio | Depende de votación booleana |  
+Detalles de una votación.( Media ) | Marta | Depende de los modelos de los distintos tipos de votación |  
+Opiniones (Media) | José Miguel | No depende |  
+Visualizador | Visualizar resultados de los nuevos tipos de votaciones( Fácil ) | Marco | No depende |  
+
+</div><br /></b><!--EndFragment-->
+</body>
+</html>
+  * Acuerdo 2023-01-02: Los test de una tarea lo realizará un miembro del 
+    mismo equipo que aquel a cargo de la implementación pero que trabaje en un 
+    módulo diferente.
