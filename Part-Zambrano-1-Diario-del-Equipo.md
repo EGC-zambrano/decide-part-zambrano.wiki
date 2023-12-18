@@ -40,7 +40,9 @@ Es importante que no haga un diario con todas las decisiones que tome, solo incl
 <li>Rodríguez García, Álvaro</li>
 <li>Rodríguez Ruiz, Antonio</li>
 </ul>
+
 * Acuerdos tomados:
+
   * Acuerdo 2023-01-01: Se ha acordado los coordinadores de cada grupo. 
     decide-part-zambrano-1: 
 	Navas Jiménez, Aurora 
@@ -82,6 +84,7 @@ Es importante que no haga un diario con todas las decisiones que tome, solo incl
 <li>Nuñez Reyes, María </li>
 <li>Rodríguez Ruiz, Antonio</li>
 </ul>
+
 * Acuerdos tomados:
 
   * Acuerdo 2023-02-01: Se ha acordado cuál va a ser la lista de tareas que se 
@@ -115,3 +118,28 @@ Es importante que no haga un diario con todas las decisiones que tome, solo incl
   * Acuerdo 2023-01-02: Los test de una tarea lo realizará un miembro del 
     mismo equipo que aquel a cargo de la implementación pero que trabaje en un 
     módulo diferente.
+
+## ACTA 2023-03
+* Fecha: 12/11/2023
+* Duración: 11:00 - 11:48
+* Asistentes:
+
+<ul>
+<li>García Aguilar, Javier </li>
+<li>García Casillas, José Miguel </li>
+<li>Inés González Diánez, Marta</li>
+<li>Navas Jiménez, Aurora </li>
+<li>Periáñez Cabrero, Pablo</li>
+<li>Rodríguez Ruiz, Antonio</li>
+</ul>
+
+* Acuerdos tomados:
+
+  * Acuerdo 2023-03-01: Se ha acordado como se van a gestionar las incidencias, para ello se ha creado el documento Plantilla de Incidencias y el documento Gestión de Incidencias. Los puntos acordados son:
+
+**Identificada una de las incidencias descritas en el apartado de Resolución de Conflictos del Acta Fundacional, se creará un reporte de incidencia siguiendo la plantilla propuesta por el equipo.
+
+**Los coordinadores revisarán el reporte, y tomarán las acciones necesarias dada la siguiente información: Gravedad, Urgencia, Involucrados, Acciones Sugeridas
+
+
+  * Acuerdo 2023-03-02: Se ha acordado que si alguna tarea le resulta muy complicada al miembro que ha decidido realizarla, puede delegarla a otro miembro.
