@@ -137,9 +137,9 @@ Es importante que no haga un diario con todas las decisiones que tome, solo incl
 
   * Acuerdo 2023-03-01: Se ha acordado como se van a gestionar las incidencias, para ello se ha creado el documento Plantilla de Incidencias y el documento Gestión de Incidencias. Los puntos acordados son:
 
-**Identificada una de las incidencias descritas en el apartado de Resolución de Conflictos del Acta Fundacional, se creará un reporte de incidencia siguiendo la plantilla propuesta por el equipo.
+> *Identificada una de las incidencias descritas en el apartado de Resolución de Conflictos del Acta Fundacional, se creará un reporte de incidencia siguiendo la plantilla propuesta por el equipo.
 
-**Los coordinadores revisarán el reporte, y tomarán las acciones necesarias dada la siguiente información: Gravedad, Urgencia, Involucrados, Acciones Sugeridas
+> *Los coordinadores revisarán el reporte, y tomarán las acciones necesarias dada la siguiente información: Gravedad, Urgencia, Involucrados, Acciones Sugeridas
 
 
   * Acuerdo 2023-03-02: Se ha acordado que si alguna tarea le resulta muy complicada al miembro que ha decidido realizarla, puede delegarla a otro miembro.
