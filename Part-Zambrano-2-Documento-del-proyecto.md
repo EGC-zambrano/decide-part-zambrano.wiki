@@ -167,7 +167,7 @@ Integración Continua y Despliegue:
 
 Validación y Despliegue en Producción: Después de las pruebas en el entorno de desarrollo, se procede con la validación final. Al alcanzar un nivel aceptable de validación, se fusiona la rama "develop" con "main". Esto desencadena automáticamente el despliegue de esta nueva característica en el entorno de producción de manera semiautomática.
 
-## Entorno de desarrollo (800 palabras aproximadamente)
+## Entorno de desarrollo
 El entorno de desarrollo que se ha usado dentro de _zambrano-part-2_ ha sido _Visual Studio Code_, concretamente la versión 1.85.1, ya que estamos bastante familiriazados en el equipo. Uno de los miembros utiliza _nvim_ versión 0.9.4, [aquí](https://github.com/AntonioRodriguezRuiz/nvim) puedes encontrar la configuración de este miembro para nvim. La mayoría de miembros utiliza Ubuntu 22.04 y un par de miembros utilizan Fedora 39.
 
 Puesto que Decide está programado usando _Django_, _Python_ (versión 3.10.12) es nuestro lenguaje de programación, junto a _JavaScript_. Adicionalmente, todos los integrantes de ambos _parts_ deben usar la extensión [_Black Formatter_](https://marketplace.visualstudio.com/items?itemName=ms-python.black-formatter) en _Visual Studio Code_, dado que en nuestra integración continua, uno de los “checks” al hacer una Pull Request a la rama _develop_ o _master_, es el uso de dicho formateador de código.
