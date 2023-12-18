@@ -8,9 +8,9 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Navas Jimenez, Aurora](https://github.com/auroranavas) | 24 | 16 | 202 | 7 | 3 | Coordinadora del grupo, votación múltiple y tests de María
 [Núñez Reyes, María](https://github.com/marnunrey2) | 40 | 11 | 400 | 6 | 3 | Coordinadora del grupo, registro de usuarios, restaurar contraseña olvidada y tests de Aurora
 [Periañez Cabrero, Pablo](https://github.com/pabpercab1) | 34 | 8 | 123 | 7 | 5 | Votación con prioridad y tests de Álvaro
-[Rodriguez García, Álvaro](https://github.com/AlvaroRodriguezGarcia-hue) | 13 | 5 | 35 | 0 | 4 | Votación booleana
-[Rodriguez Maness, Samuel Luis](https://github.com/samrodman) | 33 | 23 | 304 | 6 | 1 | Voto en blanco, reabrir votación y tests de Félix 
-**TOTAL** | 174 | tXX | tYY | tZZ | tII | Descripción breve 
+[Rodriguez García, Álvaro](https://github.com/AlvaroRodriguezGarcia-hue) | 13 | 5 | 35 | 0 | 1 | Votación booleana
+[Rodriguez Maness, Samuel Luis](https://github.com/samrodman) | 33 | 23 | 304 | 6 | 4 | Voto en blanco, reabrir votación y tests de Félix 
+**TOTAL** | 174 | 100 | 1468 | 33 | 19 | Tipos de votaciones, control sobre votaciones y control sobre usuarios
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Horas: número de horas empleadas en el proyecto
@@ -22,9 +22,7 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 
 ### Integración con otros equipos
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
+* [Part Zambrano 2](https://github.com/EGC-zambrano): Part Zambrano 1 es un equipo formado por 6 personas, en su mayoría pertenecientes al grupo 1 de teoría. Se decidió integrarse con ellos ya que compartíamos la opinión de que tratar de colaborar para aspirar a una mayor nota era beneficioso. Se llegó al consenso de que nos dividiríamos ciertas partes del sistema pero siempre manteniendo cierta correlación para incentivar la colaboración y la comunicación.
 
 ## Resumen ejecutivo
 Este resumen ejecutivo servirá para describir de una forma general los distintos aspectos que han formado parte de nuestro proyecto para la asignatura de Evolución y Gestión de la Configuración impartida en el cuarto año de Ingeniería Informática de Software. El nombre de nuestro proyecto es Decide Zambrano. El proyecto está realizado en forma de colaboración entre dos grupos distintos, que los llamamos como dos partes: Part Zambrano 1 y Part Zambrano 2. Este documento pertenece a Part Zambrano 1.
