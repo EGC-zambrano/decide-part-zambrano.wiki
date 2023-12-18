@@ -51,16 +51,20 @@ Es importante que no haga un diario con todas las decisiones que tome, solo incl
   * Acuerdo 2023-01-02: Se ha acordado que la comunicación entre los equipos 
     conformantes del proyecto se realizará a través de los coordinadores de 
     estos. Más detalles en el documento Acta Fundacional, Punto 1.1
+
   * Acuerdo 2023-01-02: Se ha acordado cómo se va a realizar el desarrollo de 
     las actividades, ambos equipos seguirán las mismas directrices. Más 
     detalles en el documento Acta Fundacional, Punto 1.2
+
   * Acuerdo 2023-01-03: Se ha acordado cómo se va a gestionar el código y se 
     ha especificado el git workflow. Más detalles en el documento Acta 
     Fundacional, Punto 1.3
+
   * Acuerdo 2023-01-04: Se ha acordado la resolución de conflictos. Se ha 
     preparado una lista de los conflictos que pueden suceder en el proyecto y 
     la resolución a los mismos. Más detalles en el documento Acta Fundacional, 
     Punto 2
+
   * Acuerdo 2023-01-05: Se ha acordado de manera general los cambios y mejoras 
     que se van a realizar al proyecto decide. Más detalles en el documento 
     ENTREGABLE EVALUACIÓN CONTINUA EVOLUCIÓN Y GESTIÓN DE LA CONFIGURACIÓN 
@@ -78,43 +82,29 @@ Es importante que no haga un diario con todas las decisiones que tome, solo incl
 <li>Rodríguez Ruiz, Antonio</li>
 </ul>
 * Acuerdos tomados:
-  * Acuerdo 2023-01-01: Se ha acordado los coordinadores de cada grupo. 
-    decide-part-zambrano-1: 
-	Navas Jiménez, Aurora 
-        Nuñez Reyes, María 
-    decide-part-zambrano-2:
-	Inés González Diánez, Marta
-        Rodríguez Ruiz, Antonio 
-  * <html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-2f00f1da-7fff-30b2-ff5b-c7dfe47cf95d"><ul style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:disc;font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1"><p dir="ltr" style="line-height:1.2;margin-top:1pt;margin-bottom:1pt;" role="presentation"><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Acuerdo 2023-02-01:</span><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"> Se ha acordado cuál va a ser la lista de tareas que se van a realizar, cada miembro de los distintos grupos elegirá periódicamente algunas de estas tareas hasta que la tabla quede completamente rellenada.</span></p></li></ul><br /><br /><div dir="ltr" style="margin-left:36pt;" align="left">
-Subsistemas | Tarea | Desarrollador | Dependencias | Test
--- | -- | -- | -- | --
-Autenticación | Registro de usuarios.( Fácil ) | Maria | No depende | Aurora
-Email al registrarse. ( Medio ) | Félix | Registro de usuarios | Samuel
-Inicio de sesión con Google ( Media ) | Marco | No depende | José Miguel
-
-Cambiar contraseña. ( Fácil / Media )  *Los token de sesión abiertos han de caducar* | Javi | No depende |  
-Cerrar Sesión.( Fácil ) *Los token de sesión abiertos han de caducar* | José Miguel | No depende |  
-Restaurar contraseña olvidada.( Media ) | Álvaro | Depende de cambiar contraseña |  
-Votaciones | Votación múltiple. ( Media ) | Aurora | No depende | Maria
-Votación por prioridad.( Media ) | Pablo | No depende |  
-Votación booleana.( Fácil ) | Álvaro | No depende | Pablo
-Permitir votos en blanco.( Fácil ) | Samuel | No depende | Félix
-Reabrir votación.( Fácil ) | Samuel | No depende | Félix
-Cabina de votación | Homepage( Fácil ) | José Miguel | No depende | Antonio
-Actualizar pagina de login( Fácil ) | Antonio | No depende | Marco
-Ver la lista de votaciones que puedes realizar y el estado de la misma. ( Medio ) | Antonio | No depende | Javi
-Vista votación múltiple( Media ) | Marta | Depende de votación múltiple |  
-Vista votación por prioridad ( Media ) | José Miguel | Depende de votación por prioridad |  
-Vista votación booleana( Fácil ) | Antonio | Depende de votación booleana |  
-Detalles de una votación.( Media ) | Marta | Depende de los modelos de los distintos tipos de votación |  
-Opiniones (Media) | José Miguel | No depende |  
-Visualizador | Visualizar resultados de los nuevos tipos de votaciones( Fácil ) | Marco | No depende |  
-
-</div><br /></b><!--EndFragment-->
-</body>
-</html>
+  * Acuerdo 2023-02-01: Se ha acordado cuál va a ser la lista de tareas que se 
+    van a realizar, cada miembro de los distintos grupos elegirá 
+    periódicamente algunas de estas tareas hasta que la tabla quede 
+    completamente rellenada.
+| Subsistemas        | Tarea                                                                           | Desarrollador | Dependencias         | Test        |
+|--------------------|---------------------------------------------------------------------------------|---------------|----------------------|-------------|
+| Autenticación      | Registro de usuarios (Fácil)                                                    | María         | No depende           | Aurora      |
+|                    | Email al registrarse (Medio)                                                    | Félix         | Registro de usuarios | Samuel      |
+|                    | Inicio de sesión con Google (Medio)                                             | Marco         | No depende           | José Miguel |
+|                    | Cambiar contraseña (Fácil/Media)                                                | Javi          | No depende           | Marco       |
+|                    | Cerrar Sesión (Fácil)                                                           | José Miguel   | No depende           | Antonio     |
+|                    | Restaurar contraseña olvidada (Media)                                           | María         | Cambiar contraseña   | Aurora      |
+| Votaciones         | Votación múltiple (Media)                                                       | Aurora        | No depende           | María       |
+|                    | Votación por prioridad (Media)                                                  | Pablo         | No depende           | Marta Inés  |
+|                    | Votación booleana (Fácil)                                                       | Álvaro        | No depende           | Pablo       |
+|                    | Permitir votos en blanco (Fácil)                                                | Samuel        | No depende           | Félix       |
+|                    | Reabrir votación (Fácil)                                                        | Samuel        | No depende           | Félix       |
+| Cabina de votación | Homepage (Fácil)                                                                | José Miguel   | No depende           | Antonio     |
+|                    | Actualizar página de login (Fácil)                                              | Antonio       | No depende           | Marco       |
+|                    | Ver la lista de votaciones que puedes realizar y el estado de la misma  (Medio) | Antonio       | No depende           | Javi        |
+|                    | Vista votación múltiple (Media)                                                 | Marta Inés    | Votación Múltiple    | José Miguel |
+|                    | Opiniones (Media)                                                               | José Miguel   | No depende           | Marco       |
+| Visualizador       | Visualizar resultados de los nuevos  tipos de votación (Fácil)                  | Marco         | Tipos de votación    | Marta Inés  |
   * Acuerdo 2023-01-02: Los test de una tarea lo realizará un miembro del 
     mismo equipo que aquel a cargo de la implementación pero que trabaje en un 
     módulo diferente.
