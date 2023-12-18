@@ -174,4 +174,13 @@ Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las ve
 Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
 
 ## Conclusiones y trabajo futuro
-Se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
+A lo largo del proyecto hemos aprendido muchas metodologías y herramientas que nos han ayudado a desarrollar el proyecto y que nos ayudarán a mejorar el desarrollo de cualquier proyecto software que tengamos que realizar en el futuro.
+
+Por una parte hemos aplicado por primera vez unos principios y metodologias robustas de integracion continua, lo que nos ha hecho aprender no solo como integrar código hecho de forma paralela para evitar conflictos y usar herramientas como github actions, si no tam bién errores comunes que se pueden cometer en el desarrollo de un proyecto software y como evitarlos, como por ejemplo asegurarse de que los tests cubren la mayor cantidad de casos posibles y que la cobertura no lo es todo. Un ejemplo de esto es un fallo que se encontro a una altura avanzada del proyecto que impedia filtrar votaciones en la lista de votaciones correctamente a pesar de que la cobertura del codigo javascript era muy alta en ese momento, el error yacía en que si bien los tests cubrían la mayoría de casos, no comprobaba que se ocultaban alguna de las votaciones en la lista.
+
+También hemos aprendido a trabajar con código de terceros con el que no estamos familiarizados, y cómo navegar y depurar una aplicación de forma óptima para encontrar los problemas sin gastar demasiado tiempo en ello.
+
+Por último nos gustaría destacar trabajo futuro que se podría realizar en el proyecto, como por ejemplo un panel de administración para
+crear votaciones, que actualmente no existe más allá de las herramientas de desarrollo de Django, o la incorporación de workflows que creen
+de forma automática nuevas branches de desarrollo cuando se crea una nueva issue en github, para que los desarrolladores puedan trabajar
+inmediatamente en la nueva funcionalidad sin tener que preocuparse de crear la branch correctamente y sin riesgos a que haya que trasladar posteriormente el código desarrollado en caso de que en lugar de develop, se haya creado por ejemplo desde master u otra rama feature.
