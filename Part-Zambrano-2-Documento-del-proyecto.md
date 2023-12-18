@@ -295,7 +295,83 @@ python manage.py runserver
 Y tras este tutorial, ya puede disfrutar de Decide. ¡A votar!
 
 ## Ejercicio de propuesta de cambio
-Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
+En la primera fase se propondrá el nuevo cambio, es decir, la nueva funcionalidad en el repositorio de Zambrano-part. Para ello se empezará escribiendo la nueva funcionalidad como un nuevo issue en el repositorio, donde seleccionaremos “Feature request”, y aparecerá una plantilla que debemos rellenar para solicitar esta nueva funcionalidad.
+
+![Issue example](https://i.imgur.com/pcj1MpW.png)
+
+Vamos a poner el ejemplo de solicitar una nueva funcionalidad de votos por el sistema D’Hont.
+Como título habrá que poner:
+feature -> zambrano-2 -> voting -> d-hont
+
+Aquí también debemos asignarnos al issue, así como debemos asignar las etiquetas correspondientes a este mismo issue.
+A partir de aquí, y habiendo usado el apartado anterior para obtener el entorno de desarrollo, podremos crear nuestra nueva rama para poder desarrollar la nueva funcionalidad. Pero antes de nada deberemos configurar la extensión BlackFormatter. En este ejemplo se enseña la instalación en VSCode:
+
+![Black Formatter](https://i.imgur.com/drNBY62.png)
+
+Y habrá que configurarla en el propio VS-Code usando:
+
+```
+"python.formatting.provider": "black",
+"editor.formatOnSave": true
+```
+Ahora que ya tenemos creado el issue y configurado el formateador de codigo, debemos abrir una rama desde develop para trabajar en la nueva funcionalidad. Esta rama podemos abrirla usando:
+```
+git checkout -b feature/d-hont-voting
+```
+Esta rama habrá que vincularla una vez que esté en remoto con el issue que hemos creado anteriormente.
+A partir de aquí, haremos los cambios convenientes para integrar nuestra funcionalidad. Todo ello realizando commits atómicos y descriptivos que representen cambios lógicos y funcionales. Dividiendo el trabajo en unidades pequeñas y significativas, y realizando commits cuando cada parte esté completa y funcione correctamente.
+```
+git add archivos_modificados
+```
+
+Los commits además deberán ser nombrados según la especificaciones de conventional commits sin hacer uso del scope (www.conventionalcommits.org). Supongamos que queremos añadir una función al censo en la que soporta los distritos para D’Hont, se podría escribir como:
+
+feat: Added support for districts
+
+Para el correcto funcionamiento del nuevo sistema D'Hont, se ha actualizado el censo para apoyar la selección de distritos.
+
+Por lo tanto nuestro comando quedaría como:
+```
+git commit -m "feat: Added support for districts …"
+```
+Una vez que tengamos toda la nueva funcionalidad de D'Hont lista, deberemos solicitar a un compañero que la testé, para ello deberá crear nuevos test y comprobar que nuestra funcionalidad esta correctamente implementada. Para ejecutar los test unitarios simplemente podemos hacer:
+```
+./manage.py test
+```
+O si solo queremos hacer los test de voting, podríamos hacer:
+```
+./manage.py test voting
+```
+También se podrá crear otro tipo de tests como los de carga, usando la herramienta locust. Y para ejecutarlos simplemente podemos hacer:
+```
+locust TestDHont
+```
+Y se ejecutará en http://localhost:8089/ la aplicación de locust donde podremos hacer test personalizados de caga en los diferentes módulos de la aplicación.
+
+Una vez que tenemos nuestra funcionalidad implementada, así como los diferentes test, podemos proceder a la creación de una Pull Request. Un paso que es recomendable es asegurarnos de mergear la rama develop en la nuestra antes de hacer pull request, para que no se generen conflictos en la misma y se agilice el proceso. Para mergear simplemente podemos hacer:
+
+```
+git checkout develop
+git pull
+git checkout feature/d-hont-voting
+git merge develop
+```
+El siguiente paso es hacer la Pull Request en sí. Para ello es necesario seguir un formato concreto, en el caso de la funcionalidad de D’Hont podría ser:
+
+Title: Feature/D-Hont voting
+
+Description: This Pull Request aims to add a D’hont tally option to votes, doing the propper tally and post-process taking into account the different districts of the census.
+
+Steps: 
+```
+pip install -r requirements.txt
+python manage.py makemigrations
+python manage.py migrate
+```
+
+Ahora, podemos proceder a publicar esta nueva PR. En ella tendremos que vincular nuestra rama y por tanto nuestra issue de la funcionalidad. Además tendremos que seleccionar a dos personas diferentes a el creador de la feature y el creador de los tests, para que aprueben esta PR. Estas dos personas pueden poner comentarios en el caso de que necesiten más explicaciones o vean algun fallo. Solo cuando estás dos personas vean el visto bueno, y cuando la PR pase los tests automáticos integrados, se podrá completar la PR, y por tanto merger la funcionalidad.
+
+Cuando esto suceda se cerrará la rama, y se resolverá a issue, terminando así todo el proceso de creacion de una funcionalidad nueva.
 
 ## Conclusiones y trabajo futuro
 A lo largo del proyecto hemos aprendido muchas metodologías y herramientas que nos han ayudado a desarrollar el proyecto y que nos ayudarán a mejorar el desarrollo de cualquier proyecto software que tengamos que realizar en el futuro.
