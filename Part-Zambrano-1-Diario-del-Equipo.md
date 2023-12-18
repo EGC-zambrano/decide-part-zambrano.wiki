@@ -89,6 +89,9 @@ Es importante que no haga un diario con todas las decisiones que tome, solo incl
     completamente rellenada.
 
 
+
+
+
 | Subsistemas        | Tarea                                                                           | Desarrollador | Dependencias         | Test        |
 |--------------------|---------------------------------------------------------------------------------|---------------|----------------------|-------------|
 | Autenticación      | Registro de usuarios (Fácil)                                                    | María         | No depende           | Aurora      |
@@ -108,6 +111,9 @@ Es importante que no haga un diario con todas las decisiones que tome, solo incl
 |                    | Vista votación múltiple (Media)                                                 | Marta Inés    | Votación Múltiple    | José Miguel |
 |                    | Opiniones (Media)                                                               | José Miguel   | No depende           | Marco       |
 | Visualizador       | Visualizar resultados de los nuevos  tipos de votación (Fácil)                  | Marco         | Tipos de votación    | Marta Inés  |
+
+
+
 
 
   * Acuerdo 2023-01-02: Los test de una tarea lo realizará un miembro del 
