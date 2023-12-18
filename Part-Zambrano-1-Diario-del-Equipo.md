@@ -83,13 +83,11 @@ Es importante que no haga un diario con todas las decisiones que tome, solo incl
 <li>Rodríguez Ruiz, Antonio</li>
 </ul>
 * Acuerdos tomados:
+
   * Acuerdo 2023-02-01: Se ha acordado cuál va a ser la lista de tareas que se 
     van a realizar, cada miembro de los distintos grupos elegirá 
     periódicamente algunas de estas tareas hasta que la tabla quede 
     completamente rellenada.
-
-
-
 
 
 | Subsistemas        | Tarea                                                                           | Desarrollador | Dependencias         | Test        |
@@ -111,8 +109,6 @@ Es importante que no haga un diario con todas las decisiones que tome, solo incl
 |                    | Vista votación múltiple (Media)                                                 | Marta Inés    | Votación Múltiple    | José Miguel |
 |                    | Opiniones (Media)                                                               | José Miguel   | No depende           | Marco       |
 | Visualizador       | Visualizar resultados de los nuevos  tipos de votación (Fácil)                  | Marco         | Tipos de votación    | Marta Inés  |
-
-
 
 
 
