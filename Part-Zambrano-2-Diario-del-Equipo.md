@@ -15,11 +15,11 @@ Es importante que no haga un diario con todas las decisiones que tome, solo incl
 * [Rodríguez Ruiz, Antonio](https://github.com/AntonioRodriguezRuiz)
 
 # Resumen de total de reuniones empleadas en el equipo
-* Total de reuniones: 3
+* Total de reuniones: 5
 * Total de reuniones presenciales: 0
-* Total de reuniones virtuales: 3
+* Total de reuniones virtuales: 5
 * Total de tiempo empleado en reuniones presenciales: 0h
-* Total de tiempo empleado en reuniones virtuales: 3h 40m
+* Total de tiempo empleado en reuniones virtuales: 5h 36m
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2023-01
@@ -30,14 +30,10 @@ Es importante que no haga un diario con todas las decisiones que tome, solo incl
 <li>Chasco Barry, Marco</li>
 <li>García Aguilar, Javier </li>
 <li>García Casillas, José Miguel </li>
-<li>Gudiel Güemes, Félix Ángel</li>
 <li>Inés González Diánez, Marta</li>
-<li>López Serrano, José María </li>
 <li>Navas Jiménez, Aurora </li>
 <li>Nuñez Reyes, María </li>
 <li>Periáñez Cabrero, Pablo</li>
-<li>Rodríguez Maness, Samuel Luis</li>
-<li>Rodríguez García, Álvaro</li>
 <li>Rodríguez Ruiz, Antonio</li>
 </ul>
 
@@ -135,14 +131,51 @@ Es importante que no haga un diario con todas las decisiones que tome, solo incl
 </ul>
 <ul>
 <li> Acuerdos tomados:</li>
-
-<ul>
   <li>Acuerdo 2023-03-01: Se ha acordado como se van a gestionar las incidencias, para ello se ha creado el documento Plantilla de Incidencias y el documento Gestión de Incidencias. Los puntos acordados son:</li>
-<ul>
+
   <li>Identificada una de las incidencias descritas en el apartado de Resolución de Conflictos del Acta Fundacional, se creará un reporte de incidencia siguiendo la plantilla propuesta por el equipo.</li>
 
  <li>Los coordinadores revisarán el reporte, y tomarán las acciones necesarias dada la siguiente información: Gravedad, Urgencia, Involucrados, Acciones Sugeridas</li>
-</ul>
 
   <li> Acuerdo 2023-03-02: Se ha acordado que si alguna tarea le resulta muy complicada al miembro que ha decidido realizarla, puede delegarla a otro miembro.</li>
 </ul>
+
+## ACTA 2023-04
+* Fecha: 18/12/2023
+* Duración: 15:53 - 16:47
+* Asistentes:
+
+<ul>
+<li>Chasco Barry, Marco </li>
+<li>García Aguilar, Javier </li>
+<li>García Casillas, José Miguel </li>
+<li>Inés González Diánez, Marta</li>
+<li>Rodríguez Ruiz, Antonio</li>
+</ul>
+
+<ul>
+<li> Acuerdos tomados:</li>
+<ul>
+<li>Acuerdo 2023-04-01: Realización de la wiki del proyecto de github decide-part-zambrano-2</li>
+</ul>
+<ul>
+
+## ACTA 2023-05
+* Fecha: 18/12/2023
+* Duración: 19:01 - 20:03
+* Asistentes:
+
+<ul>
+<li>Chasco Barry, Marco </li>
+<li>García Aguilar, Javier </li>
+<li>García Casillas, José Miguel </li>
+<li>Inés González Diánez, Marta</li>
+<li>Rodríguez Ruiz, Antonio</li>
+</ul>
+
+<ul>
+<li> Acuerdos tomados:</li>
+<ul>
+<li>Acuerdo 2023-05-01: Realización del video de las features para decide-part-zambrano-2</li>
+</ul>
+<ul>
