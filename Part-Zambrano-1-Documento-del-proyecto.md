@@ -22,7 +22,7 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 
 ### Integración con otros equipos
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 
-* [Part Zambrano 2](https://github.com/EGC-zambrano): Part Zambrano 1 es un equipo formado por 6 personas, en su mayoría pertenecientes al grupo 1 de teoría. Se decidió integrarse con ellos ya que compartíamos la opinión de que tratar de colaborar para aspirar a una mayor nota era beneficioso. Se llegó al consenso de que nos dividiríamos ciertas partes del sistema pero siempre manteniendo cierta correlación para incentivar la colaboración y la comunicación.
+* [Part Zambrano 2](https://github.com/EGC-zambrano): Part Zambrano 2 es un equipo formado por 6 personas, en su mayoría pertenecientes al grupo 1 de teoría. Se decidió integrarse con ellos ya que compartíamos la opinión de que tratar de colaborar para aspirar a una mayor nota era beneficioso. Se llegó al consenso de que nos dividiríamos ciertas partes del sistema pero siempre manteniendo cierta correlación para incentivar la colaboración y la comunicación.
 
 ## Resumen ejecutivo
 Este resumen ejecutivo servirá para describir de una forma general los distintos aspectos que han formado parte de nuestro proyecto para la asignatura de Evolución y Gestión de la Configuración impartida en el cuarto año de Ingeniería Informática de Software. El nombre de nuestro proyecto es Decide Zambrano. El proyecto está realizado en forma de colaboración entre dos grupos distintos, que los llamamos como dos partes: Part Zambrano 1 y Part Zambrano 2. Este documento pertenece a Part Zambrano 1.
