@@ -14,6 +14,7 @@
 | [Rodriguez Maness, Samuel Luis](https://github.com/samrodman) | 8 |
 
 ## Enlaces de interés:
-* [repositorio de código](https://github.com/EGC-zambrano/decide-part-zambrano) 
-* [sistema desplegado](https://loquesea.com.es) 
+* [Repositorio de código](https://github.com/EGC-zambrano/decide-part-zambrano) 
+* [Sistema desplegado](https://zambrano-part.onrender.com/)
+* [Acta Fundacional](https://docs.google.com/document/d/1mxd8yeJOOOtYiw_rrjpGwfZIhLm1dhJeUgh4jaOVUrg/edit#heading=h.i8mibadepwta)
 
