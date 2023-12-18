@@ -97,7 +97,8 @@ Es importante que no haga un diario con todas las decisiones que tome, solo incl
 |--------------------|---------------------------------------------------------------------------------|---------------|----------------------|-------------|
 | Autenticación      | Registro de usuarios (Fácil)                                                    | María         | No depende           | Aurora      |
 |                    | Email al registrarse (Medio)                                                    | Félix         | Registro de usuarios | Samuel      |
-|                    | Inicio de sesión con Google (Medio)                                             | Marco         | No depende           | José Miguel |
+|                    | Inicio de sesión con Google (Medio)                                             | Marco         |No depende           | José Miguel |
+|                    | Inicio de sesión con GitHub (Medio)                                             | Marco         |No depende           | Javier |
 |                    | Cambiar contraseña (Fácil/Media)                                                | Javi          | No depende           | Marco       |
 |                    | Cerrar Sesión (Fácil)                                                           | José Miguel   | No depende           | Antonio     |
 |                    | Restaurar contraseña olvidada (Media)                                           | María         | Cambiar contraseña   | Aurora      |
