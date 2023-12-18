@@ -48,6 +48,7 @@ Es importante que no haga un diario con todas las decisiones que tome, solo incl
     decide-part-zambrano-2:
 	Inés González Diánez, Marta
         Rodríguez Ruiz, Antonio 
+
   * Acuerdo 2023-01-02: Se ha acordado que la comunicación entre los equipos 
     conformantes del proyecto se realizará a través de los coordinadores de 
     estos. Más detalles en el documento Acta Fundacional, Punto 1.1
