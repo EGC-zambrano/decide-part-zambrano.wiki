@@ -66,33 +66,31 @@ La aplicación está formada por múltiples **subsistemas** que manejan funcione
 
 * **Visualización de resultados (visualizer).** Muestra los resultados de las votaciones en una interfaz de forma gráfica y entendible, con gráficas y tablas. Interconectado con cabina de votación (para determinar de qué cabina sacarlos).
 
-Nuestro grupo, Part Zambrano 2, ha implementado múltiples **funcionalidades y mejoras** a la aplicación, incluyendo:
+Nuestro grupo, Part Zambrano 2, ha implementado múltiples **funcionalidades y mejoras**, abordando diversas áreas y mejorando significativamente la aplicación Decide. A continuación, detallamos algunas de las funcionalidades y mejoras que hemos implementado:
 
-* **Cambio de contraseña.** Cualquier usuario puede cambiar su contraseña, para ello debe recordar su antigua contraseña.
+* **Cambio de contraseña.** Ahora, cualquier usuario tiene la capacidad de cambiar su contraseña directamente desde la aplicación. Este proceso implica la verificación de la antigua contraseña para garantizar la seguridad de las cuentas de usuario.
 
-* **ReCAPTCHA.** Cuando un usuario quiere registrarse o iniciar sesión tendrá que realizar un reCAPTCHA verificando no ser un robot.
+* **ReCAPTCHA.** Con el objetivo de reforzar la seguridad, hemos integrado la funcionalidad de reCAPTCHA durante los procesos de registro e inicio de sesión. Esto ayuda a prevenir el acceso no autorizado al sistema, asegurando que los usuarios sean auténticos.
 
-* **Login con Google.** Permite iniciar sesión con Google en la aplicación Decide.
+* **Login con Google y GitHub.** Facilitamos aún más el acceso a la aplicación mediante la implementación de opciones de inicio de sesión con cuentas de Google y Github. Esto amplía las opciones de autenticación para los usuarios, proporcionando flexibilidad y comodidad.
 
-* **Login con Github.** Permite iniciar sesión con Github en la aplicación Decide.
+* **Rehacer la página de login.** Hemos rediseñado por completo la página de inicio de sesión, no solo desde el punto de vista estético, sino también implementando la lógica necesaria para generar y gestionar los tokens de sesión de manera eficiente.
 
-* **Rehacer la página de login.** Cambio de la interfaz gráfica y realización de la lógica necesaria para generar el token de sesión.
+* **Workflow de Black Formatter.** Implementamos un flujo de trabajo automatizado utilizando Black Formatter, que facilita el formateo automático del código. Además, se realiza un commit automático en caso de realizar algún formateo, lo que contribuye a mantener un código limpio y consistente.
 
-* **Workflow de Black Formatter.** Workflow que permite el formateo automático del código y realiza un commit en caso de formatear algo. 
+* **Workflow de automatización de entrega.** Establecimos un flujo de trabajo que automatiza la creación de imágenes Docker, las cuales se almacenan en el repositorio. Además, al realizar un push con una tag específica, se genera automáticamente una release correspondiente a dicha tag, agilizando el proceso de entrega.
 
-* **Workflow de automatización de entrega.** Workflow que realiza una imagen de docker que queda guardada en el repositorio, además al realizar un push con una tag se crea una release automáticamente con dicho tag. 
+* **Listado de votaciones.** Implementamos una funcionalidad que permite a los usuarios visualizar todas las votaciones en las que están incluidos en el censo. Además, se indica el estado de cada votación, ya sea abierta o cerrada.
 
-* **Listado de votaciones.** Permite ver todas las votaciones en las que estás incluído en el censo y su estado (abierta o cerrada).
+* **Visualizer.** Realizamos mejoras significativas en la vista de visualización, incorporando dos tipos de gráficas adicionales: una de barras y un pie chart. Esto proporciona a los usuarios una representación más visual y comprensible de los resultados de las votaciones.
 
-* **Visualizer.** Cambio en la vista de visualización, añadiendo dos gráficas, una de barras y un pie chart.
+* **Cabina de votación para multivoting.** Desarrollamos una interfaz específica para votaciones con múltiples opciones, incluyendo el correspondiente JavaScript para garantizar un funcionamiento correcto. También actualizamos la paleta de colores de la aplicación para una experiencia visual mejorada.
 
-* **Cabina de votación para multivoting.** Vista para votación multiopciones, incluyendo el JavaScript correspondiente para el funcionamiento correcto del mismo, y cambio de la paleta de color de la aplicación.
+* **Página de inicio.** Creamos una página de inicio completa y estandarizamos los estilos CSS en toda la aplicación para garantizar coherencia en la interfaz de usuario.
 
-* **Página de inicio.** Creación de la página incial en su totalidad y estandariazación de estilos CSS que se reutilizaran en toda la aplicación.
+* **Cerrar sesión.** Implementamos la funcionalidad esencial de cierre de sesión, permitiendo a los usuarios finalizar su sesión de manera segura.
 
-* **Cerrar sesión.** Implementación de la funcionalidad de cierre de sesión.
-
-* **Opiniones sobre  votaciones.** Implementación de la funcionalidad de opiniones que consiste en la creación del modelo opiniones, formularios del mismo, views, paths el añadido del mismo en el panel del administrador y el frontend correspondiente. 
+* **Opiniones sobre  votaciones.** Introducimos una funcionalidad de opiniones, que abarca la creación del modelo de opiniones, formularios correspondientes, vistas, rutas, la inclusión en el panel de administrador y la integración del frontend. Esto ofrece a los usuarios la oportunidad de expresar y compartir sus opiniones sobre las votaciones.
  
 
 
