@@ -1,15 +1,15 @@
 ### Indicadores del proyecto
 
-(_debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces_)
+(_se ha usado el historial de github y gitfame para seguir estas métricas_)
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Gudiel Güemes, Félix Ángel](https://github.com/FelixoGudiel) | 30 | 37 | 785| ZZ | II | Verificación de cuenta por correo, integración de Sendgrid y tests de Samuel
-[Navas Jimenez, Aurora](https://github.com/auroranavas) | 24 | 16 | 537 | ZZ | II | Coordinadora del grupo, votación múltiple y tests de María
-[Núñez Reyes, María](https://github.com/marnunrey2) | 40 | 11 | 763 | ZZ | II | Coordinadora del grupo, registro de usuarios, restaurar contraseña olvidada y tests de Aurora
-[Periañez Cabrero, Pablo](https://github.com/pabpercab1) | 34 | 8 | 235 | ZZ | II | Votación con prioridad y tests de Álvaro
-[Rodriguez García, Álvaro](https://github.com/AlvaroRodriguezGarcia-hue) | 13 | 5 | 40 | ZZ | II | Votación booleana
-[Rodriguez Maness, Samuel Luis](https://github.com/samrodman) | 33 | 23 | 810 | ZZ | II | Voto en blanco, reabrir votación y tests de Félix 
+[Gudiel Güemes, Félix Ángel](https://github.com/FelixoGudiel) | 30 | 37 | 404| ZZ | II | Verificación de cuenta por correo, integración de Sendgrid y tests de Samuel
+[Navas Jimenez, Aurora](https://github.com/auroranavas) | 24 | 16 | 202 | ZZ | II | Coordinadora del grupo, votación múltiple y tests de María
+[Núñez Reyes, María](https://github.com/marnunrey2) | 40 | 11 | 400 | ZZ | II | Coordinadora del grupo, registro de usuarios, restaurar contraseña olvidada y tests de Aurora
+[Periañez Cabrero, Pablo](https://github.com/pabpercab1) | 34 | 8 | 123 | ZZ | II | Votación con prioridad y tests de Álvaro
+[Rodriguez García, Álvaro](https://github.com/AlvaroRodriguezGarcia-hue) | 13 | 5 | 35 | ZZ | II | Votación booleana
+[Rodriguez Maness, Samuel Luis](https://github.com/samrodman) | 33 | 23 | 304 | ZZ | II | Voto en blanco, reabrir votación y tests de Félix 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
