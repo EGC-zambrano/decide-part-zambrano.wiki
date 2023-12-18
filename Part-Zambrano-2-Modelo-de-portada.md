@@ -12,5 +12,5 @@
 
 ## Enlaces de interés:
 * [repositorio de código](https://github.com/EGC-zambrano/decide-part-zambrano) 
-* [sistema desplegado](zambrano-part.onrender.com/) 
+* [sistema desplegado](https://zambrano-part.onrender.com/) 
 
