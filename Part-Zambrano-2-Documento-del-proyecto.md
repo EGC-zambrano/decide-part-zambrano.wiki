@@ -168,7 +168,131 @@ Integración Continua y Despliegue:
 Validación y Despliegue en Producción: Después de las pruebas en el entorno de desarrollo, se procede con la validación final. Al alcanzar un nivel aceptable de validación, se fusiona la rama "develop" con "main". Esto desencadena automáticamente el despliegue de esta nueva característica en el entorno de producción de manera semiautomática.
 
 ## Entorno de desarrollo (800 palabras aproximadamente)
-Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
+El entorno de desarrollo que se ha usado dentro de _zambrano-part-2_ ha sido _Visual Studio Code_, concretamente la versión 1.85.1, ya que estamos bastante familiriazados en el equipo. Uno de los miembros utiliza _nvim_ versión 0.9.4, [aquí](https://github.com/AntonioRodriguezRuiz/nvim) puedes encontrar la configuración de este miembro para nvim. La mayoría de miembros utiliza Ubuntu 22.04 y un par de miembros utilizan Fedora 39.
+
+Puesto que Decide está programado usando _Django_, _Python_ (versión 3.10.12) es nuestro lenguaje de programación, junto a _JavaScript_. Adicionalmente, todos los integrantes de ambos _parts_ deben usar la extensión [_Black Formatter_](https://marketplace.visualstudio.com/items?itemName=ms-python.black-formatter) en _Visual Studio Code_, dado que en nuestra integración continua, uno de los “checks” al hacer una Pull Request a la rama _develop_ o _master_, es el uso de dicho formateador de código.
+
+Respecto al gestor base de datos usados, el utilizado ha sido _PostgreSQL_, concretamente la versión 14.10.
+
+A continuación, mostraremos las instrucciones a seguir para la instalación de decide-part-zambrano en su máquina local:
+1. Instale las principales dependencias del proyecto:
+
+Para Ubuntu:
+```
+sudo apt update
+sudo apt install python3.10 python3.10-dev python3.10-venv python3-pip
+sudo apt install postgresql libpq-dev
+```
+
+Para Fedora:
+```
+sudo dnf update
+sudo dnf install python3.10 python3.10-devel python3.10-venv python3-pip
+sudo dnf install postgresql libpq
+```
+
+2. Si no tiene _Git_ instalado en su máquina ejecute los siguientes comandos:
+
+Para Ubuntu:
+```
+sudo apt install git
+git config --global user.name "[[nombre]]" 
+git config --global user.email [[email]]
+```
+Para Fedora:
+```
+sudo dnf install git
+git config --global user.name "[[nombre]]" 
+git config --global user.email [[email]]
+```
+
+> Si necesita generar una clave SSH para usar su cuenta de GitHub en local, siga las instrucciones de este enlace https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account
+
+3. Para crear la base de datos en _PostgreSQL_:
+```
+sudo su - postgres
+psql -c "create user decideuser with password 'decidepass123'"
+psql -c "create database decidedb owner decideuser"
+exit
+```
+4. A continuación, clone nuestro repositorio:
+```
+git clone https://github.com/EGC-zambrano/decide-part-zambrano.git
+```
+5. Navegue hacia el directorio donde ha clonado el repositorio y cree un entorno virtual de Python:
+```
+python3.10 -m venv .venv
+source .venv/bin/activate
+```
+6. Instale las dependencias de la aplicación web (en el directorio raíz):
+```
+pip install -r requirements.txt
+```
+7. Cree el archivo local_settings.py de la siguiente manera:
+```
+cd decide
+vim local_settings.py
+```
+8. Copie el siguiente contenido y péguelo dentro del archivo:
+```
+ALLOWED_HOSTS = ["*"]
+
+# Modules in use, commented modules that you won't use
+MODULES = [
+    'authentication',
+    'base',
+    'booth',
+    'census',
+    'mixnet',
+    'postproc',
+    'store',
+    'visualizer',
+    'voting',
+]
+
+BASEURL = 'http://localhost:8000'
+
+APIS = {
+    'authentication': BASEURL,
+    'base': BASEURL,
+    'booth': BASEURL,
+    'census': BASEURL,
+    'mixnet': BASEURL,
+    'postproc': BASEURL,
+    'store': BASEURL,
+    'visualizer': BASEURL,
+    'voting': BASEURL,
+}
+
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': 'decidedb',
+        'USER': 'decideuser',
+        'PASSWORD': 'decidepass123',
+        'HOST': 'localhost',
+        'PORT': '5432',
+    }
+}
+
+# number of bits for the key, all auths should use the same number of bits
+KEYBITS = 256
+```
+9. Cree un super usuario para poder acceder al panel de administrador de Decide (en el mismo directorio que local_settings.py):
+```
+python manage.py createsuperuser
+Username: admin
+Email: admin@admin.com
+Password: admin
+Password: admin
+```
+10. Haga las migraciones y ejecute la aplicación:
+```
+python manage.py makemigrations
+python manage.py migrate
+python manage.py runserver
+```
+Y tras este tutorial, ya puede disfrutar de Decide. ¡A votar!
 
 ## Ejercicio de propuesta de cambio
 Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
