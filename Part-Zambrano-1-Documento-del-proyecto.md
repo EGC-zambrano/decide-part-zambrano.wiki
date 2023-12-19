@@ -10,7 +10,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Periañez Cabrero, Pablo](https://github.com/pabpercab1) | 38 | 17 | 590 | 9 | 5 | Votación con prioridad, tests de Álvaro y tests de locust
 [Rodriguez García, Álvaro](https://github.com/AlvaroRodriguezGarcia-hue) | 13 | 5 | 35 | 0 | 1 | Votación booleana
 [Rodriguez Maness, Samuel Luis](https://github.com/samrodman) | 33 | 23 | 304 | 6 | 4 | Voto en blanco, reabrir votación y tests de Félix 
-**TOTAL** | 195 | 140 | 2316 | 38 | 21 | Tipos de votaciones, control sobre votaciones y control sobre usuarios
+**TOTAL** | 195 | 140 | 2316 | 40 | 21 | Tipos de votaciones, control sobre votaciones y control sobre usuarios
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Horas: número de horas empleadas en el proyecto
