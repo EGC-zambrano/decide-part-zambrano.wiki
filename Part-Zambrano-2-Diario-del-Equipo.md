@@ -102,7 +102,8 @@
 | Cabina de votación | Homepage (Fácil)                                                                | José Miguel   | No depende           | Antonio     |
 |                    | Actualizar página de login (Fácil)                                              | Antonio       | No depende           | Marco       |
 |                    | Ver la lista de votaciones que puedes realizar y el estado de la misma  (Medio) | Antonio       | No depende           | Javi        |
-|                    | Vista votación múltiple (Media)                                                 | Marta Inés    | Votación Múltiple    | José Miguel |
+|                    | Vista votación múltiple (Media)                                                 | Marta Inés    | Votación Múltiple    | José Miguel
+|                    | Vista votación prioridad                                                 | Marta Inés    | Votación por prioridad    | 
 |                    | Opiniones (Media)                                                               | José Miguel   | No depende           | Marco       |
 | Visualizador       | Visualizar resultados de los nuevos  tipos de votación (Fácil)                  | Marco         | Tipos de votación    | Marta Inés  |
 
