@@ -80,7 +80,7 @@ Nuestro grupo, Part Zambrano 1, ha implementado múltiples **funcionalidades y m
 
 * **Email tras registrarse.** Después de que un usuario se registre, la aplicación le enviará un email para verificarlo. Si un usuario no verificado intenta votar en una cabina, se le devolverá a la página de inicio y se le dirá que verifique su cuenta.
 
-* **Restaurar contraseña.** Una vez registrado, el usuario puede restablecer su contraseña. Para ello, tendrá que introducir su email y un correo será enviado a su dirección con un enlace para restaurar la contraseña.
+* **Restaurar contraseña.** Si el usuario olvida su contraseña, puede restablecerla. Para ello, tendrá que introducir su email (el utilizado en su cuenta al registrarse) y un correo será enviado a su dirección con un enlace para restaurar la contraseña.
 
 * **Votación múltiple.** Permite crear una votación donde se puedan elegir múltiples respuestas, a diferencia del resto de votaciones donde solo se puede elegir una. Esto aumentará la variedad de votaciones que se puedan realizar con la aplicación.
 
