@@ -7,7 +7,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Gudiel Güemes, Félix Ángel](https://github.com/FelixoGudiel) | 30 | 37 | 404| 7 | 3 | Verificación de cuenta por correo, integración de Sendgrid y tests de Samuel
 [Navas Jimenez, Aurora](https://github.com/auroranavas) | 35 | 23 | 380 | 11 | 5 | Coordinadora del grupo, votación múltiple, importación del censo via CSV y tests de María
 [Núñez Reyes, María](https://github.com/marnunrey2) | 46 | 35 | 603 | 7 | 4 | Coordinadora del grupo, registro de usuarios, restaurar contraseña olvidada y tests de Aurora
-[Periañez Cabrero, Pablo](https://github.com/pabpercab1) | 38 | 17 | 590 | 9 | 5 | Votación con prioridad, tests de votación boolean y tests de locust
+[Periañez Cabrero, Pablo](https://github.com/pabpercab1) | 38 | 17 | 590 | 9 | 5 | Votación con prioridad, tests de Álvaro y tests de locust
 [Rodriguez García, Álvaro](https://github.com/AlvaroRodriguezGarcia-hue) | 13 | 5 | 35 | 0 | 1 | Votación booleana
 [Rodriguez Maness, Samuel Luis](https://github.com/samrodman) | 33 | 23 | 304 | 6 | 4 | Voto en blanco, reabrir votación y tests de Félix 
 **TOTAL** | 195 | 140 | 1671 | 38 | 21 | Tipos de votaciones, control sobre votaciones y control sobre usuarios
