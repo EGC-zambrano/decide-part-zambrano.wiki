@@ -9,9 +9,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [García Casillas, José Miguel](https://github.com/JMGarCas) | 30 | 26 | 368 | 2 | 5 | Implementación de la homepage y reutilización de los estilos. Implementación de logout en la autenticación. Implementación de las opiniones para las votaciones.Testing de otras features y revisiones mediante Pull Requests
 [González Diánez, Marta Inés](https://github.com/MartaInes) | 35 | 18 | 334 | 3 | 6 | Implementación del frontend de todos los tipos de votaciones con Html y Javascript. Testing de otras features y revisiones mediante Pull Requests
 [Rodriguez Ruiz, Antonio](https://github.com/AntonioRodriguezRuiz) | 60 | 78 | 2225-1100 (Formateo de codigo del proyecto en PR #10) | 5 | 9 | Foco principal en la coordinación del trabajo dentro del grupo de trabajo y en colaboración con el otro equipo, además de trabajar en la creación de nuevas características, testing de otras, revisiones de trabajo e implementación de scripts para mejorar el proceso de CI.
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-**TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
+**TOTAL** | 185  | 188 | 3364 | 30 | 33 | Descripción breve 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Horas: número de horas empleadas en el proyecto
