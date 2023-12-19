@@ -80,6 +80,8 @@ Nuestro grupo, Part Zambrano 1, ha implementado múltiples **funcionalidades y m
 
 * **Email tras registrarse.** Después de que un usuario se registre, la aplicación le enviará un email para verificarlo. Si un usuario no verificado intenta votar en una cabina, se le devolverá a la página de inicio y se le dirá que verifique su cuenta.
 
+* **Restaurar contraseña.** Una vez registrado, el usuario puede restablecer su contraseña. Para ello, tendrá que introducir su email y un correo será enviado a su dirección con un enlace para restaurar la contraseña.
+
 * **Votación múltiple.** Permite crear una votación donde se puedan elegir múltiples respuestas, a diferencia del resto de votaciones donde solo se puede elegir una. Esto aumentará la variedad de votaciones que se puedan realizar con la aplicación.
 
 * **Votación en blanco.** Permite que una votación se pueda votar en blanco mediante un atributo que, si se activa al crear la pregunta, crea una opción de votar en blanco debajo de las demás. Esto permitirá a los usuarios que no estén de acuerdo con las opciones de la pregunta votar igualmente.
@@ -87,6 +89,10 @@ Nuestro grupo, Part Zambrano 1, ha implementado múltiples **funcionalidades y m
 * **Votación booleana.** Permite crear una votación que solo tenga opciones de sí y no, facilitando crear preguntas que se respondan de dicha forma. A diferencia de otros tipos de votaciones este crea las opciones automáticamente, sin permitir crear más. También es compatible con la votación en blanco, añadiendo una tercera opción al respecto si el atributo se activa.
 
 * **Reabrir votaciones.** Permite volver a abrir una votación después de cerrarla, dando la oportunidad a usuarios que no pudieron votar en el plazo a hacerlo. Al hacerlo, el atributo de fecha de finalización de la votación se reiniciará.
+
+* **Votación por prioridad.** Permite llevar a cabo una votación en la que los votantes asignarán una nota del 1 al número de opciones que tenga la pregunta.
+
+* **Importación del censo via CSV.** Permite al administrador crear el número de instancias del censo que quiera a través de un archivo CSV.
 
 ## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 En el contexto actual, la integración de la tecnología en procesos democráticos es fundamental para garantizar la transparencia y participación efectiva de los ciudadanos. El proyecto de desarrollo de una página web para votaciones se ha convertido en una herramienta esencial para abordar este objetivo, concentrándose en aspectos cruciales como la autenticación del usuario, la ejecución de votaciones, la cabina de votaciones virtual, un visualizador de resultados en tiempo real y una funcionalidad clave: la gestión eficiente del censo electoral.
