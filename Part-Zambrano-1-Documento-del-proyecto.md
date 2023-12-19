@@ -94,7 +94,7 @@ Nuestro grupo, Part Zambrano 1, ha implementado múltiples **funcionalidades y m
 
 * **Importación del censo via CSV.** Permite al administrador crear el número de instancias del censo que quiera a través de un archivo CSV.
 
-## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+## Visión global del proceso de desarrollo
 En el contexto actual, la integración de la tecnología en procesos democráticos es fundamental para garantizar la transparencia y participación efectiva de los ciudadanos. El proyecto de desarrollo de una página web para votaciones se ha convertido en una herramienta esencial para abordar este objetivo, concentrándose en aspectos cruciales como la autenticación del usuario, la ejecución de votaciones, la cabina de votaciones virtual, un visualizador de resultados en tiempo real y una funcionalidad clave: la gestión eficiente del censo electoral.
 
 La autenticación de usuarios representa el pilar fundamental de este proyecto, priorizando la seguridad y la legitimidad de cada voto emitido. A través de robustos sistemas de verificación y protección de identidad, se ha buscado garantizar la integridad del proceso electoral digital, permitiendo únicamente la participación de usuarios autorizados y evitando la duplicidad de votos.
