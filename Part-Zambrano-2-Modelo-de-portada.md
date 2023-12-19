@@ -4,10 +4,10 @@
 
 | Miembro | Implicación |
 | ------------- | ------------- |
-| [Chasco Barry, Marco](https://github.com/Marchabar) | 9 |
-| [García Aguilar, Javier](https://github.com/JaviGarc1a) | 9 |
-| [García Casillas, José Miguel](https://github.com/JMGarCas) | 9 |
-| [González Diánez, Marta Inés](https://github.com/MartaInes) | 8 |
+| [Chasco Barry, Marco](https://github.com/Marchabar) | 10 |
+| [García Aguilar, Javier](https://github.com/JaviGarc1a) | 10 |
+| [García Casillas, José Miguel](https://github.com/JMGarCas) | 10 |
+| [González Diánez, Marta Inés](https://github.com/MartaInes) | 9 |
 | [Rodríguez Ruiz, Antonio](https://github.com/AntonioRodriguezRuiz) | 10 |
 
 ## Enlaces de interés:
