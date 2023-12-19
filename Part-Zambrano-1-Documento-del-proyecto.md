@@ -5,7 +5,7 @@
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Gudiel Güemes, Félix Ángel](https://github.com/FelixoGudiel) | 30 | 37 | 404| 7 | 3 | Verificación de cuenta por correo, integración de Sendgrid y tests de Samuel
-[Navas Jimenez, Aurora](https://github.com/auroranavas) | 34 | 22 | 380 | 11 | 4 | Coordinadora del grupo, votación múltiple, importación del censo via CSV y tests de María
+[Navas Jimenez, Aurora](https://github.com/auroranavas) | 34 | 22 | 380 | 11 | 5 | Coordinadora del grupo, votación múltiple, importación del censo via CSV y tests de María
 [Núñez Reyes, María](https://github.com/marnunrey2) | 46 | 35 | 603 | 7 | 4 | Coordinadora del grupo, registro de usuarios, restaurar contraseña olvidada y tests de Aurora
 [Periañez Cabrero, Pablo](https://github.com/pabpercab1) | 34 | 8 | 123 | 7 | 5 | Votación con prioridad y tests de Álvaro
 [Rodriguez García, Álvaro](https://github.com/AlvaroRodriguezGarcia-hue) | 13 | 5 | 35 | 0 | 1 | Votación booleana
