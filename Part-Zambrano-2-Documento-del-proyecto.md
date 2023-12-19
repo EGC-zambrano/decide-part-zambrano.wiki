@@ -4,7 +4,7 @@
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Chasco Barry, Marco](https://github.com/Marchabar) | 30 | 47 | 650 | 16 | 9 | Implementación de autenticación con Google mediante el uso de Allauth. Implementación de autenticación con GitHub mediante el uso de SocialAuth. Implementación del visualizador de resultados con el uso de ChartJS. Testing de otras features y revisiones mediante Pull Requests
+[Chasco Barry, Marco](https://github.com/Marchabar) | 30 | 47 | 650 | 16 | 9 | Implementación de autenticación con Google mediante el uso de Allauth. Implementación de autenticación con GitHub mediante el uso de SocialAuth. Implementación del visualizador de resultados mediante el uso de ChartJS. Testing de otras features y revisiones mediante Pull Requests
 [García Aguilar, Javier](https://github.com/JaviGarc1a) | 30 | 19 | 350 | 4 | 4 | Implementación de ReCaptcha en la autenticación. Implementación del cambio de contraseña en la autenticación. Testing de otras features y revisiones mediante Pull Requests 
 [García Casillas, José Miguel](https://github.com/JMGarCas) | 30 | 26 | 368 | 2 | 5 | Implementación de la homepage y reutilización de los estilos. Implementación de logout en la autenticación. Implementación de las opiniones para las votaciones.Testing de otras features y revisiones mediante Pull Requests
 [González Diánez, Marta Inés](https://github.com/MartaInes) | 35 | 18 | 334 | 3 | 6 | Implementación del frontend de todos los tipos de votaciones con Html y Javascript. Testing de otras features y revisiones mediante Pull Requests
